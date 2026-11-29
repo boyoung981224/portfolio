@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Observation and Intervention · No. 29</title>
+  <meta name="description" content="An interactive poster about the moment observation becomes intervention.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231e241c'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23e5ebcb' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23e5ebcb'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="poster" aria-label="Interactive poster: Observation and Intervention">
+    <header class="heading">
+      <div class="edition"><span>A STUDY IN STILLNESS</span><span>INTERACTIVE EDITION / 029</span></div>
+      <h1>OBSERVATION<span class="and">AND</span>INTERVENTION</h1>
+      <div class="subtitle"><span>THE MOMENT OBSERVATION<br>BECOMES INTERVENTION</span><span class="mark" aria-hidden="true">✳</span></div>
+    </header>
+    <section class="scene" aria-label="A motionless room. Move your hand toward the television to awaken it.">
+      <img class="room" src="images/room.jpg" alt="A cozy room with a vintage television, leafy plants, a sleeping cat, coffee and an open book.">
+      <!-- Each object uses the same artwork coordinate system. CSS variables define its crop and position. -->
+      <button class="object plant" data-object="plant" aria-label="Awaken the plant"><span class="art"></span></button>
+      <button class="object cat" data-object="cat" aria-label="Awaken the cat"><span class="art"></span><span class="tail art"></span></button>
+      <button class="object book" data-object="book" aria-label="Turn a book page"><span class="art"></span><span class="page art"></span></button>
+      <button class="object coffee" data-object="coffee" aria-label="Warm the coffee"><span class="art"></span><span class="steam"><i></i><i></i><i></i></span></button>
+      <button class="object tv" data-object="tv" aria-label="Turn on the television" aria-pressed="false">
+        <span class="art"></span>
+        <span class="screen"><span class="screen-title">OBSERVATION<br><small>AND</small><br>INTERVENTION</span><span class="screen-copy">THE MOMENT OBSERVATION<br>BECOMES INTERVENTION</span></span>
+      </button>
+      <div class="scene-caption"><span class="state">01 / OBSERVATION</span><span class="instruction">MOVE YOUR HAND CLOSER</span></div>
+    </section>
+    <footer>
+      <div class="body-copy"><p>In a motionless world, everything appears silent and complete.<br>But the moment a hand reaches in, the stillness breaks,<br>and time begins to move again.</p><p class="closing">Observation watches. Intervention transforms.</p></div>
+      <div class="details"><time>2026.09.30 - 2026.10.06</time><button class="reset" aria-label="Reset the room to stillness">RESET THE STILLNESS ↺</button><span>NO. 29</span></div>
+    </footer>
+  </main>
+  <div class="hand" aria-hidden="true">☝</div>
+  <p class="sr-only" id="announcement" aria-live="polite"></p>
+<a href="../../a-n-e.html" aria-label="포트폴리오로 돌아가기" style="position:fixed;top:16px;left:16px;z-index:2147483647;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,0.92);color:#111;font:500 13px/1.2 'Noto Sans KR',Arial,sans-serif;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,0.25);">← 포트폴리오로 돌아가기</a></body>
+</html>

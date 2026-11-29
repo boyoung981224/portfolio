@@ -1,0 +1,1382 @@
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html,
+body {
+
+    width: 100%;
+    height: 100%;
+
+}
+
+
+body {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+
+    background: #07090c;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+
+/* =========================================================
+   A4 POSTER
+========================================================= */
+
+#poster {
+
+    position: relative;
+
+    width: min(92vw, 595px);
+
+    aspect-ratio: 210 / 297;
+
+    overflow: hidden;
+
+    background: #05080d;
+
+    box-shadow:
+        0 30px 100px
+        rgba(0, 0, 0, .75);
+
+}
+
+
+
+/* =========================================================
+   SCENES
+========================================================= */
+
+.scene {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition:
+        opacity .65s ease;
+
+}
+
+
+.scene.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+
+/* =========================================================
+   IMAGES
+========================================================= */
+
+.scene-image {
+
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    user-select: none;
+
+    pointer-events: none;
+
+}
+
+
+
+/* =========================================================
+   TOP UI
+========================================================= */
+
+#topUI {
+
+    position: absolute;
+
+    left: 20px;
+    right: 20px;
+    top: 18px;
+
+    z-index: 500;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color:
+        rgba(255, 255, 255, .7);
+
+    font-size: 6px;
+
+    letter-spacing: .20em;
+
+    pointer-events: none;
+
+}
+
+
+
+/* =========================================================
+   SCENE NUMBER
+========================================================= */
+
+.scene-number {
+
+    position: absolute;
+
+    left: 24px;
+    top: 55px;
+
+    z-index: 50;
+
+    color: white;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: .20em;
+
+}
+
+
+
+/* =========================================================
+   CAPTION
+========================================================= */
+
+.scene-caption {
+
+    position: absolute;
+
+    left: 24px;
+    bottom: 48px;
+
+    z-index: 50;
+
+    max-width: 75%;
+
+    color: white;
+
+    font-size: 7px;
+
+    font-weight: 500;
+
+    line-height: 1.6;
+
+    letter-spacing: .18em;
+
+    text-transform: uppercase;
+
+    text-shadow:
+        0 2px 12px
+        rgba(0,0,0,.65);
+
+}
+
+
+
+/* =========================================================
+   SCENE 01
+
+   FIRST PERSON WALK
+========================================================= */
+
+#scene1.active
+.first-person {
+
+    animation:
+        firstPersonWalk
+        5s
+        ease-in-out
+        forwards;
+
+}
+
+
+@keyframes firstPersonWalk {
+
+
+    0% {
+
+        transform:
+            scale(1.13)
+            translate(0,0);
+
+    }
+
+
+    20% {
+
+        transform:
+            scale(1.16)
+            translate(-2px,3px);
+
+    }
+
+
+    40% {
+
+        transform:
+            scale(1.19)
+            translate(2px,-3px);
+
+    }
+
+
+    60% {
+
+        transform:
+            scale(1.22)
+            translate(-2px,3px);
+
+    }
+
+
+    80% {
+
+        transform:
+            scale(1.25)
+            translate(2px,-2px);
+
+    }
+
+
+    100% {
+
+        transform:
+            scale(1.27)
+            translate(0,0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 02
+
+   LOOK AT CLOUD
+========================================================= */
+
+#scene2.active
+.scene-image {
+
+    animation:
+        lookAtCloud
+        5s
+        ease-in-out
+        forwards;
+
+}
+
+
+@keyframes lookAtCloud {
+
+
+    0% {
+
+        transform:
+            scale(1.12)
+            translateY(0);
+
+    }
+
+
+    35% {
+
+        transform:
+            scale(1.20)
+            translateY(8%);
+
+    }
+
+
+    65% {
+
+        transform:
+            scale(1.20)
+            translateY(8%);
+
+    }
+
+
+    100% {
+
+        transform:
+            scale(1.15)
+            translateY(0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   CLOUD PIXEL
+========================================================= */
+
+#cloudPixel {
+
+    position: absolute;
+
+    /*
+        이미지에서 구름 위치에 맞게
+        이 두 값만 수정 가능
+    */
+
+    top: 23%;
+    left: 57%;
+
+    width: 48px;
+    height: 48px;
+
+    z-index: 100;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    opacity: 0;
+
+}
+
+
+#cloudPixel span {
+
+    background: #152837;
+
+}
+
+
+#cloudPixel span:nth-child(2),
+#cloudPixel span:nth-child(4),
+#cloudPixel span:nth-child(6),
+#cloudPixel span:nth-child(8) {
+
+    background: #e3f7ff;
+
+}
+
+
+#scene2.active
+#cloudPixel {
+
+    animation:
+        cloudError
+        .45s
+        steps(1)
+        infinite;
+
+}
+
+
+@keyframes cloudError {
+
+
+    0%,
+    20% {
+
+        opacity: 0;
+
+    }
+
+
+    21%,
+    35% {
+
+        opacity: 1;
+
+    }
+
+
+    36%,
+    55% {
+
+        opacity: 0;
+
+    }
+
+
+    56%,
+    72% {
+
+        opacity: 1;
+
+        transform:
+            translateX(4px);
+
+    }
+
+
+    73%,
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 03
+
+   GLITCH SPREAD
+========================================================= */
+
+.glitch-block {
+
+    position: absolute;
+
+    z-index: 100;
+
+    opacity: 0;
+
+    background:
+
+        repeating-linear-gradient(
+
+            90deg,
+
+            #ffffff 0 6px,
+
+            #172b3d 6px 12px,
+
+            #4ec6ff 12px 18px
+
+        );
+
+}
+
+
+.glitch01 {
+
+    width: 75px;
+    height: 14px;
+
+    left: 15%;
+    top: 21%;
+
+}
+
+
+.glitch02 {
+
+    width: 40px;
+    height: 58px;
+
+    right: 13%;
+    top: 35%;
+
+}
+
+
+.glitch03 {
+
+    width: 90px;
+    height: 13px;
+
+    left: 40%;
+    top: 53%;
+
+}
+
+
+.glitch04 {
+
+    width: 52px;
+    height: 25px;
+
+    left: 17%;
+    top: 68%;
+
+}
+
+
+#scene3.active
+.glitch-block {
+
+    animation:
+        glitchSpread
+        .32s
+        steps(2)
+        infinite;
+
+}
+
+
+@keyframes glitchSpread {
+
+
+    0% {
+
+        opacity: 0;
+
+    }
+
+
+    25% {
+
+        opacity: .9;
+
+    }
+
+
+    45% {
+
+        opacity: .4;
+
+        transform:
+            translateX(10px);
+
+    }
+
+
+    70% {
+
+        opacity: .85;
+
+        transform:
+            translateX(-6px);
+
+    }
+
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateX(0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 04
+
+   DISCOVER EDGE
+========================================================= */
+
+#scene4.active
+.scene-image {
+
+    animation:
+        edgeDiscover
+        5s
+        ease-in-out
+        forwards;
+
+}
+
+
+@keyframes edgeDiscover {
+
+
+    0% {
+
+        transform:
+            scale(1.14)
+            translateX(-4%);
+
+    }
+
+
+    100% {
+
+        transform:
+            scale(1.04)
+            translateX(3%);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 05
+
+   WORLD BREAKS
+========================================================= */
+
+#scene5.active
+.scene-image {
+
+    animation:
+        puzzleBreak
+        5s
+        ease-in-out
+        forwards;
+
+}
+
+
+@keyframes puzzleBreak {
+
+
+    0% {
+
+        transform:
+            scale(1.08);
+
+        filter:
+            brightness(1);
+
+    }
+
+
+    35% {
+
+        transform:
+            scale(1.12);
+
+    }
+
+
+    40% {
+
+        transform:
+            scale(1.12)
+            translate(-7px,3px);
+
+    }
+
+
+    44% {
+
+        transform:
+            scale(1.12)
+            translate(8px,-5px);
+
+    }
+
+
+    48% {
+
+        transform:
+            scale(1.12)
+            translate(-5px,4px);
+
+    }
+
+
+    52% {
+
+        transform:
+            scale(1.12)
+            translate(5px,-2px);
+
+    }
+
+
+    100% {
+
+        transform:
+            scale(1);
+
+        filter:
+            brightness(.78);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 06
+
+   BIG ZOOM OUT
+========================================================= */
+
+.zoom-world {
+
+    transform:
+        scale(1.8);
+
+}
+
+
+#scene6.active
+.zoom-world {
+
+    animation:
+        zoomOutWorld
+        3.2s
+        cubic-bezier(.65,0,.2,1)
+        forwards;
+
+}
+
+
+@keyframes zoomOutWorld {
+
+
+    0% {
+
+        transform:
+            scale(1.8);
+
+        filter:
+            blur(4px);
+
+    }
+
+
+    25% {
+
+        filter:
+            blur(1px);
+
+    }
+
+
+    100% {
+
+        transform:
+            scale(1);
+
+        filter:
+            blur(0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   PLAYER CONNECTED
+========================================================= */
+
+#playerConnected {
+
+    position: absolute;
+
+    left: 30px;
+    top: 100px;
+
+    z-index: 100;
+
+    color: white;
+
+    font-size: 23px;
+
+    font-weight: 700;
+
+    line-height: 1.05;
+
+    letter-spacing: .08em;
+
+    opacity: 0;
+
+}
+
+
+#scene6.active
+#playerConnected {
+
+    animation:
+        playerConnected
+        .4s
+        2.1s
+        forwards;
+
+}
+
+
+@keyframes playerConnected {
+
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(8px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 07
+
+   PLAYER WORLD
+========================================================= */
+
+.player-world {
+
+    transition:
+        transform .12s linear,
+        filter .12s linear;
+
+}
+
+
+#cursorIcon {
+
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    z-index: 150;
+
+    color: white;
+
+    font-size: 50px;
+
+    transform:
+        translate(-50%,-50%);
+
+    text-shadow:
+        0 3px 12px
+        rgba(0,0,0,.8);
+
+    pointer-events: none;
+
+}
+
+
+.player-hint {
+
+    position: absolute;
+
+    left: 50%;
+    top: 76px;
+
+    transform:
+        translateX(-50%);
+
+    z-index: 150;
+
+    color:
+        rgba(255,255,255,.75);
+
+    font-size: 6px;
+
+    letter-spacing: .25em;
+
+    pointer-events: none;
+
+}
+
+
+
+/* =========================================================
+   CLICK PIXEL
+========================================================= */
+
+.player-pixel {
+
+    position: absolute;
+
+    width: 30px;
+    height: 30px;
+
+    z-index: 180;
+
+    pointer-events: none;
+
+    transform:
+        translate(-50%,-50%);
+
+    background:
+
+        repeating-linear-gradient(
+
+            90deg,
+
+            #ffffff 0 6px,
+
+            #132536 6px 12px,
+
+            #58caff 12px 18px
+
+        );
+
+}
+
+
+
+/* =========================================================
+   SCENE 08
+========================================================= */
+
+.complete-message {
+
+    position: absolute;
+
+    left: 50%;
+    top: 80px;
+
+    transform:
+        translateX(-50%);
+
+    z-index: 100;
+
+    color: white;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: .22em;
+
+    white-space: nowrap;
+
+    opacity: 0;
+
+}
+
+
+#scene8.active
+.complete-message {
+
+    animation:
+        realityComplete
+        .8s
+        1s
+        forwards;
+
+}
+
+
+@keyframes realityComplete {
+
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translate(-50%,10px);
+
+    }
+
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translate(-50%,0);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 09
+========================================================= */
+
+#scene9.active
+.scene-image {
+
+    animation:
+        normalAgain
+        6s
+        ease-out
+        forwards;
+
+}
+
+
+@keyframes normalAgain {
+
+
+    from {
+
+        transform:
+            scale(1.10);
+
+    }
+
+
+    to {
+
+        transform:
+            scale(1);
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SCENE 10
+   FINAL
+========================================================= */
+
+#scene10 {
+
+    background: #05080d;
+
+}
+
+
+.final-image {
+
+    opacity: .92;
+
+}
+
+
+.final-content {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 100;
+
+    color: white;
+
+    pointer-events: none;
+
+}
+
+
+
+/*
+   작은 PUZZLE WORLD만 추가
+*/
+
+.final-label {
+
+    position: absolute;
+
+    left: 50%;
+    top: 18%;
+
+    transform:
+        translateX(-50%);
+
+    font-size: 7px;
+
+    letter-spacing: .35em;
+
+    white-space: nowrap;
+
+    opacity: .65;
+
+}
+
+
+
+/*
+   이미지 자체의 REALITY? 아래 질문
+*/
+
+.final-question {
+
+    position: absolute;
+
+    left: 50%;
+    top: 61%;
+
+    transform:
+        translateX(-50%);
+
+    width: 85%;
+
+    text-align: center;
+
+    font-size: 9px;
+
+    line-height: 1.8;
+
+    letter-spacing: .22em;
+
+}
+
+
+
+/* =========================================================
+   FINAL BOTTOM
+========================================================= */
+
+.final-bottom {
+
+    position: absolute;
+
+    left: 25px;
+    right: 25px;
+    bottom: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-end;
+
+}
+
+
+.final-keywords {
+
+    font-size: 6px;
+
+    line-height: 1.7;
+
+    letter-spacing: .18em;
+
+    opacity: .6;
+
+}
+
+
+.final-number {
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: .20em;
+
+}
+
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+#progress {
+
+    position: absolute;
+
+    left: 22px;
+    right: 22px;
+    bottom: 15px;
+
+    z-index: 500;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: white;
+
+    font-size: 6px;
+
+    letter-spacing: .15em;
+
+    pointer-events: none;
+
+}
+
+
+.progress-track {
+
+    flex: 1;
+
+    height: 2px;
+
+    background:
+        rgba(255,255,255,.25);
+
+}
+
+
+#progressBar {
+
+    width: 10%;
+
+    height: 100%;
+
+    background: white;
+
+    transition:
+        width .6s ease;
+
+}
+
+
+
+/* =========================================================
+   START SCREEN
+========================================================= */
+
+#startScreen {
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 2000;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    padding-bottom: 65px;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,.65),
+            rgba(0,0,0,0) 50%
+        );
+
+    pointer-events: none;
+
+}
+
+
+.start-small {
+
+    margin-bottom: 12px;
+
+    color:
+        rgba(255,255,255,.6);
+
+    font-size: 6px;
+
+    letter-spacing: .30em;
+
+}
+
+
+#startButton {
+
+    padding:
+        11px
+        20px;
+
+    border:
+        1px solid
+        rgba(255,255,255,.9);
+
+    background:
+        rgba(0,0,0,.55);
+
+    color: white;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 8px;
+
+    letter-spacing: .22em;
+
+    cursor: pointer;
+
+    pointer-events: auto;
+
+    transition:
+        background .25s,
+        color .25s;
+
+}
+
+
+#startButton:hover {
+
+    background: white;
+
+    color: black;
+
+}
+
+
+.start-guide {
+
+    margin-top: 12px;
+
+    color:
+        rgba(255,255,255,.45);
+
+    font-size: 5px;
+
+    letter-spacing: .20em;
+
+}
+
+
+
+/* =========================================================
+   MUSIC VIDEO
+
+   영상은 숨기고 소리만 사용
+========================================================= */
+
+#bgMusic {
+
+    display: none;
+
+}

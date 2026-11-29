@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BETWEEN TWO SELVES</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100%;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #050303;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    .poster {
+      position: relative;
+
+      /* 원본 포스터 비율 */
+      width: min(92vw, calc(92vh * 1055 / 1491));
+      aspect-ratio: 1055 / 1491;
+
+      overflow: hidden;
+      cursor: none;
+      user-select: none;
+
+      box-shadow:
+        0 25px 80px rgba(0, 0, 0, 0.75),
+        0 0 1px rgba(255,255,255,.15);
+
+      --reveal: 0%;
+      --line-opacity: 0;
+      --line-x: 0%;
+    }
+
+    .poster img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      pointer-events: none;
+    }
+
+    /* 첫 번째 포스터 */
+    .poster-one {
+      z-index: 1;
+    }
+
+    /* 두 번째 포스터
+       마우스 위치까지 왼쪽에서부터 보임 */
+    .poster-two {
+      z-index: 2;
+
+      clip-path: inset(
+        0
+        calc(100% - var(--reveal))
+        0
+        0
+      );
+
+      filter: brightness(.98) contrast(1.03);
+    }
+
+    /* 경계선 */
+    .boundary {
+      position: absolute;
+      z-index: 5;
+
+      top: 0;
+      left: var(--line-x);
+
+      width: 2px;
+      height: 100%;
+
+      transform: translateX(-50%);
+
+      opacity: var(--line-opacity);
+
+      background:
+        linear-gradient(
+          to bottom,
+          transparent 0%,
+          #ff2017 12%,
+          #ff5145 48%,
+          #d70b0b 82%,
+          transparent 100%
+        );
+
+      box-shadow:
+        0 0 5px rgba(255, 34, 24, .95),
+        0 0 13px rgba(255, 20, 10, .75),
+        0 0 28px rgba(255, 0, 0, .35);
+
+      pointer-events: none;
+    }
+
+    /* 선을 완벽한 직선이 아니라
+       심리적 균열처럼 보이게 하는 작은 조각 */
+    .boundary::before,
+    .boundary::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      width: 14px;
+      height: 1px;
+
+      background: rgba(255, 45, 35, .85);
+
+      box-shadow:
+        0 0 5px rgba(255,0,0,.7);
+
+      transform-origin: center;
+    }
+
+    .boundary::before {
+      top: 31%;
+      transform:
+        translateX(-50%)
+        rotate(-34deg);
+    }
+
+    .boundary::after {
+      top: 62%;
+      transform:
+        translateX(-50%)
+        rotate(29deg);
+    }
+
+    /* 커서 */
+    .cursor {
+      position: absolute;
+      z-index: 6;
+
+      width: 22px;
+      height: 22px;
+
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 50%;
+
+      transform: translate(-50%, -50%);
+
+      opacity: 0;
+
+      pointer-events: none;
+
+      mix-blend-mode: difference;
+
+      transition:
+        width .18s ease,
+        height .18s ease,
+        opacity .18s ease;
+    }
+
+    .poster:hover .cursor {
+      opacity: 1;
+    }
+
+    /* 마우스를 올렸을 때 살짝 확대 */
+    .poster:hover .cursor {
+      width: 28px;
+      height: 28px;
+    }
+
+    /* 모바일 */
+    @media (max-width: 600px) {
+      body {
+        overflow: auto;
+        padding: 16px;
+      }
+
+      .poster {
+        width: 100%;
+        cursor: crosshair;
+      }
+
+      .cursor {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="poster" id="poster">
+
+    <img
+      src="poster1.jpg"
+      alt=""
+      class="poster-one"
+    />
+
+    <img
+      src="poster2.jpg"
+      alt=""
+      class="poster-two"
+    />
+
+    <div class="boundary"></div>
+    <div class="cursor"></div>
+
+  </div>
+
+
+  <script>
+    const poster = document.querySelector("#poster");
+    const cursor = document.querySelector(".cursor");
+
+    let current = 0;
+    let target = 0;
+    let inside = false;
+
+
+    poster.addEventListener("mouseenter", () => {
+      inside = true;
+
+      poster.style.setProperty(
+        "--line-opacity",
+        "1"
+      );
+    });
+
+
+    poster.addEventListener("mousemove", (event) => {
+
+      const rect =
+        poster.getBoundingClientRect();
+
+      const x =
+        event.clientX - rect.left;
+
+      const y =
+        event.clientY - rect.top;
+
+      let percent =
+        (x / rect.width) * 100;
+
+      percent =
+        Math.max(0, Math.min(100, percent));
+
+      target = percent;
+
+
+      /* 커서 위치 */
+      cursor.style.left = `${x}px`;
+      cursor.style.top = `${y}px`;
+    });
+
+
+    poster.addEventListener("mouseleave", () => {
+
+      inside = false;
+
+      /*
+        포스터 밖으로 나가면
+        다시 첫 번째 포스터로 복귀
+      */
+      target = 0;
+
+      poster.style.setProperty(
+        "--line-opacity",
+        "0"
+      );
+    });
+
+
+    /* 부드러운 움직임 */
+    function animate() {
+
+      current +=
+        (target - current) * 0.10;
+
+      poster.style.setProperty(
+        "--reveal",
+        `${current}%`
+      );
+
+      poster.style.setProperty(
+        "--line-x",
+        `${current}%`
+      );
+
+      requestAnimationFrame(animate);
+    }
+
+    animate();
+  </script>
+
+<a href="../../a-n-e.html" aria-label="포트폴리오로 돌아가기" style="position:fixed;top:16px;left:16px;z-index:2147483647;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:10px 18px;border-radius:999px;background:rgba(255,255,255,0.92);color:#111;font:500 13px/1.2 'Noto Sans KR',Arial,sans-serif;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,0.25);">← 포트폴리오로 돌아가기</a></body>
+</html>
