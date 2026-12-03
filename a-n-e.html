@@ -6,336 +6,351 @@
 <title>a-n-e · BOYOUNG CHOI · 포트폴리오</title>
 <meta name="description" content="디자이너 최보영(BOYOUNG CHOI)의 포트폴리오 · 브랜딩, 그래픽, UX/UI">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif+KR:wght@400;600;700&amp;display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
 a{color:inherit;text-decoration:none}a:hover{opacity:.7}
+.menu2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font:16px 'EB Garamond',serif}
+.menu2>a,.dd2-btn{min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.dd2{position:relative}.dd2-btn span{color:#9A9992;transition:transform .25s}
+.dd2-list{position:absolute;right:-14px;top:100%;z-index:20;margin:0;padding:8px 0;list-style:none;min-width:160px;background:#151515;border:1px solid #2C2C2A;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.dd2-list a{display:flex;min-height:40px;align-items:center;padding:0 18px;font-size:17px}
+.dd2-list a:hover{background:#1f1f1f;opacity:1}
+.dd2:hover .dd2-list,.dd2:focus-within .dd2-list{opacity:1;visibility:visible}
+.dd2:hover .dd2-btn span{transform:rotate(45deg)}
 </style>
 <style>[hidden]{display:none !important}</style>
 
 </head>
 <body>
-<div data-root="poster-page" style="position: relative; min-height: 100vh; font-family: 'Noto Sans KR', sans-serif; color: #111111; background: #FFFFFF; word-break: keep-all">
+<div data-root="poster-page" style="position: relative; min-height: 100vh; font-family: 'Noto Serif KR', 'EB Garamond', serif; color: #E4E3DD; background: #111111; word-break: keep-all">
 
-  <header style="border-bottom: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-      <a href="index.html#portfolio" style="display: flex; flex-direction: column; gap: 4px">
-        <span style="font-size: 18px; font-weight: 700">BOYOUNG CHOI</span>
-        <span style="font-size: 12px; color: #555555">최보영 · Designer</span>
+  <header style="border-bottom: 1px solid #2C2C2A">
+    <div style="max-width: 1440px; margin: 0 auto; padding: 20px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center">
+      <a href="index.html" style="display: inline-flex; align-items: baseline; gap: 8px; min-height: 44px; align-items: center">
+        <span style="font: 700 22px/1 'Noto Serif KR', serif; letter-spacing: -0.02em">최보영</span>
+        <span style="font: 13px 'EB Garamond', serif; color: #9A9992">Boyoung Choi</span>
       </a>
-      <nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; gap: 8px 36px; font-size: 16px">
-        <a href="index.html#portfolio" style="min-height: 44px; display: inline-flex; align-items: center">Portfolio</a>
-        <a href="index.html#about" style="min-height: 44px; display: inline-flex; align-items: center">About</a>
-        <a href="index.html#skills" style="min-height: 44px; display: inline-flex; align-items: center">Tools</a>
-        <a href="index.html#contact" style="min-height: 44px; display: inline-flex; align-items: center">Contact</a>
+      <nav aria-label="주요 메뉴" class="menu2">
+        <div class="dd2">
+          <a href="index.html#work" class="dd2-btn">Work <span aria-hidden="true">+</span></a>
+          <ul class="dd2-list">
+            <li><a href="index.html#branding">Branding</a></li>
+            <li><a href="index.html#uxui">UX/UI</a></li>
+            <li><a href="index.html#poster">Poster</a></li>
+          </ul>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main style="max-width: 1440px; margin: 0 auto; padding: 48px 40px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 72px">
-    <a href="index.html#portfolio" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; color: #555555">← 작품 목록으로</a>
+    <a href="index.html#portfolio" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; color: #9A9992">← 작품 목록으로</a>
 
     <div style="display: flex; flex-direction: column; gap: 28px">
-      <span style="font-size: 13px; letter-spacing: 0.12em; color: #555555">PROJECT 08</span>
+      <span style="font-size: 13px; letter-spacing: 0.12em; color: #9A9992">PROJECT 08</span>
       <h1 style="margin: 0; font-size: clamp(40px, 5.6vw, 80px); line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">a-n-e</h1>
-      <p style="margin: 0; font-size: 20px; color: #555555">29주 동안 매주 주제에 맞춰 만든 AI 포스터 시리즈</p>
+      <p style="margin: 0; font-size: 20px; color: #9A9992">29주 동안 매주 주제에 맞춰 만든 AI 포스터 시리즈</p>
     </div>
 
-    <dl style="margin: 0; display: flex; flex-wrap: wrap; border-top: 1px solid #111111; border-bottom: 1px solid #DDDDDD">
+    <dl style="margin: 0; display: flex; flex-wrap: wrap; border-top: 1px solid #E4E3DD; border-bottom: 1px solid #2C2C2A">
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">CATEGORY</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">CATEGORY</dt>
         <dd style="margin: 0; font-size: 16px">AI Poster / Graphic</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">PERIOD</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">PERIOD</dt>
         <dd style="margin: 0; font-size: 16px">2026 · 29 Weeks</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">ROLE</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">ROLE</dt>
         <dd style="margin: 0; font-size: 16px">개인 프로젝트 100%</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">AI TOOLS</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">AI TOOLS</dt>
         <dd style="margin: 0; font-size: 16px">Gemini, ChatGPT</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">TOOLS</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">TOOLS</dt>
         <dd style="margin: 0; font-size: 16px">Figma, Photoshop, Illustrator, HTML/CSS</dd>
       </div>
     </dl>
 
     <div style="display: flex; flex-wrap: wrap; gap: 56px; justify-content: space-between">
       <h2 style="flex: 1 1 280px; margin: 0; font-size: 26px; font-weight: 700">Overview</h2>
-      <div style="flex: 0 1 720px; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 16px; line-height: 1.9; color: #555555">
+      <div style="flex: 0 1 720px; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 16px; line-height: 1.9; color: #9A9992">
         <p style="margin: 0">매주 새로운 주제를 선정하고 다양한 시각적 표현을 탐구하며 디자인 역량을 확장하기 위해 시작한 포스터 프로젝트입니다. 환경, 사회, 감정, 일상 등 다양한 주제를 바탕으로 하나의 메시지를 시각적으로 전달하는 방법을 고민했습니다.</p>
         <p style="margin: 0">생성형 AI를 활용하여 아이디어를 시각화하고, 주제에 적합한 이미지, 타이포그래피, 컬러, 레이아웃을 구성했습니다. 단순한 이미지 생성에 그치지 않고 디자인 의도에 맞게 수정하고 발전시키며, AI와 디자인을 결합한 다양한 표현 가능성을 탐구했습니다.</p>
       </div>
     </div>
 
     <section aria-label="주차별 포스터" style="display: flex; flex-direction: column; gap: 32px">
-      <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: baseline; border-top: 1px solid #DDDDDD; padding-top: 40px">
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: baseline; border-top: 1px solid #2C2C2A; padding-top: 40px">
         <h2 style="margin: 0; font-size: 26px; font-weight: 700">29 Weeks</h2>
-        <span style="font-size: 14px; color: #555555">포스터를 누르면 크게 볼 수 있어요.</span>
+        <span style="font-size: 14px; color: #9A9992">포스터를 누르면 크게 볼 수 있어요.</span>
       </div>
       <div style="display: flex; flex-wrap: wrap; gap: 40px 24px">
         <button type="button" data-i="0" aria-label="WEEK 01 환경 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/b3d32bfa53453ceb4181be796cb3e887.jpg" alt="WEEK 01 환경 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/b3d32bfa53453ceb4181be796cb3e887.jpg" alt="WEEK 01 환경 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 01</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 01</span>
               <span style="font-size: 16px; font-weight: 500">환경</span>
             </span>
           </button>
 <button type="button" data-i="1" aria-label="WEEK 02 타이트한 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/4a783143e705a0df349b0fbd623a2ecf.jpg" alt="WEEK 02 타이트한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/4a783143e705a0df349b0fbd623a2ecf.jpg" alt="WEEK 02 타이트한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 02</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 02</span>
               <span style="font-size: 16px; font-weight: 500">타이트한</span>
             </span>
           </button>
 <button type="button" data-i="2" aria-label="WEEK 03 과자 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/61eafc552cab34d5163a68f00ce8ca47.jpg" alt="WEEK 03 과자 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/61eafc552cab34d5163a68f00ce8ca47.jpg" alt="WEEK 03 과자 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 03</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 03</span>
               <span style="font-size: 16px; font-weight: 500">과자</span>
             </span>
           </button>
 <button type="button" data-i="3" aria-label="WEEK 04 폭발 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/715c283ddea3e76684b1addb35d19b30.jpg" alt="WEEK 04 폭발 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/715c283ddea3e76684b1addb35d19b30.jpg" alt="WEEK 04 폭발 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 04</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 04</span>
               <span style="font-size: 16px; font-weight: 500">폭발</span>
             </span>
           </button>
 <button type="button" data-i="4" aria-label="WEEK 05 긴장 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/fa6d133e8d270a85b31767a132141eec.jpg" alt="WEEK 05 긴장 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/fa6d133e8d270a85b31767a132141eec.jpg" alt="WEEK 05 긴장 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 05</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 05</span>
               <span style="font-size: 16px; font-weight: 500">긴장</span>
             </span>
           </button>
 <button type="button" data-i="5" aria-label="WEEK 06 렌즈 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/bbc347871b2c6568063bc096d070724f.jpg" alt="WEEK 06 렌즈 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/bbc347871b2c6568063bc096d070724f.jpg" alt="WEEK 06 렌즈 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 06</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 06</span>
               <span style="font-size: 16px; font-weight: 500">렌즈</span>
             </span>
           </button>
 <button type="button" data-i="6" aria-label="WEEK 07 스파클링 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/55dd8f15cf72a11b9d658fd2eaba867c.jpg" alt="WEEK 07 스파클링 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/55dd8f15cf72a11b9d658fd2eaba867c.jpg" alt="WEEK 07 스파클링 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 07</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 07</span>
               <span style="font-size: 16px; font-weight: 500">스파클링</span>
             </span>
           </button>
 <button type="button" data-i="7" aria-label="WEEK 08 블랭크 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/1591cfccc83d8c6e982f8ed7f811a5c1.jpg" alt="WEEK 08 블랭크 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/1591cfccc83d8c6e982f8ed7f811a5c1.jpg" alt="WEEK 08 블랭크 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 08</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 08</span>
               <span style="font-size: 16px; font-weight: 500">블랭크</span>
             </span>
           </button>
 <button type="button" data-i="8" aria-label="WEEK 09 비춰진 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/d429da6a825879864719df24223ed41f.jpg" alt="WEEK 09 비춰진 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/d429da6a825879864719df24223ed41f.jpg" alt="WEEK 09 비춰진 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 09</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 09</span>
               <span style="font-size: 16px; font-weight: 500">비춰진</span>
             </span>
           </button>
 <button type="button" data-i="9" aria-label="WEEK 10 흐르는 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/11a3f1e3be94807d219bf03d07385665.jpg" alt="WEEK 10 흐르는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/11a3f1e3be94807d219bf03d07385665.jpg" alt="WEEK 10 흐르는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 10</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 10</span>
               <span style="font-size: 16px; font-weight: 500">흐르는</span>
             </span>
           </button>
 <button type="button" data-i="10" aria-label="WEEK 11 아지랑이 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/382829b7500601840b1d14cfd6702044.jpg" alt="WEEK 11 아지랑이 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/382829b7500601840b1d14cfd6702044.jpg" alt="WEEK 11 아지랑이 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 11</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 11</span>
               <span style="font-size: 16px; font-weight: 500">아지랑이</span>
             </span>
           </button>
 <button type="button" data-i="11" aria-label="WEEK 12 습한 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/1131d130532a102d677a1659579f9f81.jpg" alt="WEEK 12 습한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/1131d130532a102d677a1659579f9f81.jpg" alt="WEEK 12 습한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 12</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 12</span>
               <span style="font-size: 16px; font-weight: 500">습한</span>
             </span>
           </button>
 <button type="button" data-i="12" aria-label="WEEK 13 상록 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/67f3e28d1ddace57450a971a72933e58.jpg" alt="WEEK 13 상록 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/67f3e28d1ddace57450a971a72933e58.jpg" alt="WEEK 13 상록 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 13</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 13</span>
               <span style="font-size: 16px; font-weight: 500">상록</span>
             </span>
           </button>
 <button type="button" data-i="13" aria-label="WEEK 14 풋풋한 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/2da145e77601d32a0b25f4a9673cc60b.jpg" alt="WEEK 14 풋풋한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/2da145e77601d32a0b25f4a9673cc60b.jpg" alt="WEEK 14 풋풋한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 14</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 14</span>
               <span style="font-size: 16px; font-weight: 500">풋풋한</span>
             </span>
           </button>
 <button type="button" data-i="14" aria-label="WEEK 15 선언문 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/a2c47364f54f618264e34d696816f6ff.jpg" alt="WEEK 15 선언문 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/a2c47364f54f618264e34d696816f6ff.jpg" alt="WEEK 15 선언문 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 15</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 15</span>
               <span style="font-size: 16px; font-weight: 500">선언문</span>
             </span>
           </button>
 <button type="button" data-i="15" aria-label="WEEK 16 유연한 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/6590c49808dbcf624285902d77c9915e.jpg" alt="WEEK 16 유연한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/6590c49808dbcf624285902d77c9915e.jpg" alt="WEEK 16 유연한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 16</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 16</span>
               <span style="font-size: 16px; font-weight: 500">유연한</span>
             </span>
           </button>
 <button type="button" data-i="16" aria-label="WEEK 17 숨겨진 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/23f9d25fc1225cee509d5351453e5759.jpg" alt="WEEK 17 숨겨진 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/23f9d25fc1225cee509d5351453e5759.jpg" alt="WEEK 17 숨겨진 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 17</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 17</span>
               <span style="font-size: 16px; font-weight: 500">숨겨진</span>
             </span>
           </button>
 <button type="button" data-i="17" aria-label="WEEK 18 드러나는 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/ef9b391594cb2c88aa609eeb35896e38.jpg" alt="WEEK 18 드러나는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/ef9b391594cb2c88aa609eeb35896e38.jpg" alt="WEEK 18 드러나는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 18</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 18</span>
               <span style="font-size: 16px; font-weight: 500">드러나는</span>
             </span>
           </button>
 <button type="button" data-i="18" aria-label="WEEK 18 드러나는 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/b50a50040d8254e34c3fa5b3dd630619.jpg" alt="WEEK 18 드러나는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/b50a50040d8254e34c3fa5b3dd630619.jpg" alt="WEEK 18 드러나는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 18 · 그라디언트</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 18 · 그라디언트</span>
               <span style="font-size: 16px; font-weight: 500">드러나는</span>
             </span>
           </button>
 <button type="button" data-i="19" aria-label="WEEK 18 드러나는 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/01ad89fbaf6f2a3acfd49a23d0f4b963.jpg" alt="WEEK 18 드러나는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/01ad89fbaf6f2a3acfd49a23d0f4b963.jpg" alt="WEEK 18 드러나는 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 18 · 화이트</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 18 · 화이트</span>
               <span style="font-size: 16px; font-weight: 500">드러나는</span>
             </span>
           </button>
 <button type="button" data-i="20" aria-label="WEEK 19 투명하지 않은 맑음 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/af861af0a28a1d4d0d18ee6f35e9b1e6.jpg" alt="WEEK 19 투명하지 않은 맑음 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/af861af0a28a1d4d0d18ee6f35e9b1e6.jpg" alt="WEEK 19 투명하지 않은 맑음 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 19</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 19</span>
               <span style="font-size: 16px; font-weight: 500">투명하지 않은 맑음</span>
             </span>
           </button>
 <button type="button" data-i="21" aria-label="WEEK 20 반복되지 않는 반복 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/a9f0384f4bc55e13840faf6e71a689f1.jpg" alt="WEEK 20 반복되지 않는 반복 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/a9f0384f4bc55e13840faf6e71a689f1.jpg" alt="WEEK 20 반복되지 않는 반복 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 20</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 20</span>
               <span style="font-size: 16px; font-weight: 500">반복되지 않는 반복</span>
             </span>
           </button>
 <button type="button" data-i="22" aria-label="WEEK 21 움직이지 않는 움직임 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/50751b4571dd764dd50be2c9f8af6dfc.jpg" alt="WEEK 21 움직이지 않는 움직임 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/50751b4571dd764dd50be2c9f8af6dfc.jpg" alt="WEEK 21 움직이지 않는 움직임 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 21 · 01</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 21 · 01</span>
               <span style="font-size: 16px; font-weight: 500">움직이지 않는 움직임</span>
             </span>
           </button>
 <button type="button" data-i="23" aria-label="WEEK 21 움직이지 않는 움직임 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/559c18ba5e031e6e9df25cf242e6d683.jpg" alt="WEEK 21 움직이지 않는 움직임 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/559c18ba5e031e6e9df25cf242e6d683.jpg" alt="WEEK 21 움직이지 않는 움직임 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 21 · 02</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 21 · 02</span>
               <span style="font-size: 16px; font-weight: 500">움직이지 않는 움직임</span>
             </span>
           </button>
 <button type="button" data-i="24" aria-label="WEEK 22 정의 내려지지 않은 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/5fdc3119962cfe838f9073d50e517c8a.jpg" alt="WEEK 22 정의 내려지지 않은 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/5fdc3119962cfe838f9073d50e517c8a.jpg" alt="WEEK 22 정의 내려지지 않은 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 22</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 22</span>
               <span style="font-size: 16px; font-weight: 500">정의 내려지지 않은</span>
             </span>
           </button>
 <button type="button" data-i="25" aria-label="WEEK 23 완성되지 않은 완성 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/dcb50706e48a634ef419a4c6f9357f70.jpg" alt="WEEK 23 완성되지 않은 완성 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/dcb50706e48a634ef419a4c6f9357f70.jpg" alt="WEEK 23 완성되지 않은 완성 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 23</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 23</span>
               <span style="font-size: 16px; font-weight: 500">완성되지 않은 완성</span>
             </span>
           </button>
 <button type="button" data-i="26" aria-label="WEEK 24 작지만 거대한 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/549a34062cfe3b928ded0b82b443e680.jpg" alt="WEEK 24 작지만 거대한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/549a34062cfe3b928ded0b82b443e680.jpg" alt="WEEK 24 작지만 거대한 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 24 · 코딩</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 24 · 코딩</span>
               <span style="font-size: 16px; font-weight: 500">작지만 거대한</span>
             </span>
           </button>
 <button type="button" data-i="27" aria-label="WEEK 25 고요함과 터짐 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/f503c51ceb7ee188fab766f5d895f0ed.jpg" alt="WEEK 25 고요함과 터짐 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/f503c51ceb7ee188fab766f5d895f0ed.jpg" alt="WEEK 25 고요함과 터짐 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 25 · 코딩</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 25 · 코딩</span>
               <span style="font-size: 16px; font-weight: 500">고요함과 터짐</span>
             </span>
           </button>
 <button type="button" data-i="28" aria-label="WEEK 26 진짜와 가짜 그리고 경계선 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/1e611395bdde83ebd1668b8092b1b2a5.jpg" alt="WEEK 26 진짜와 가짜 그리고 경계선 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/1e611395bdde83ebd1668b8092b1b2a5.jpg" alt="WEEK 26 진짜와 가짜 그리고 경계선 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 26 · 코딩</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 26 · 코딩</span>
               <span style="font-size: 16px; font-weight: 500">진짜와 가짜 그리고 경계선</span>
             </span>
           </button>
 <button type="button" data-i="29" aria-label="WEEK 27 현실과 허구 또는 진짜 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/5cba11dcff4538b506a895a7d86757e6.jpg" alt="WEEK 27 현실과 허구 또는 진짜 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/5cba11dcff4538b506a895a7d86757e6.jpg" alt="WEEK 27 현실과 허구 또는 진짜 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 27 · 코딩</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 27 · 코딩</span>
               <span style="font-size: 16px; font-weight: 500">현실과 허구 또는 진짜</span>
             </span>
           </button>
 <button type="button" data-i="30" aria-label="WEEK 28 규칙과 틈 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/746286f76187134b1c328dbc3af2a0c2.jpg" alt="WEEK 28 규칙과 틈 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/746286f76187134b1c328dbc3af2a0c2.jpg" alt="WEEK 28 규칙과 틈 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 28 · 코딩</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 28 · 코딩</span>
               <span style="font-size: 16px; font-weight: 500">규칙과 틈</span>
             </span>
           </button>
 <button type="button" data-i="31" aria-label="WEEK 29 관찰과 개입 포스터 크게 보기" style="flex: 1 1 240px; max-width: calc((100% - 72px) / 4 + 0.1px); min-width: 200px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: zoom-in; display: flex; flex-direction: column; gap: 14px">
-            <img src="assets/7a23ebaf44dbee7a899577d5f0fc6512.jpg" alt="WEEK 29 관찰과 개입 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #F2F2F2; object-position: 50% 37.048%">
+            <img src="assets/7a23ebaf44dbee7a899577d5f0fc6512.jpg" alt="WEEK 29 관찰과 개입 AI 포스터" loading="lazy" style="width: 100%; aspect-ratio: 1 / 1.414; object-fit: cover; display: block; background: #1D1D1D; object-position: 50% 37.048%">
             <span style="display: flex; flex-direction: column; gap: 4px">
-              <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WEEK 29 · 코딩</span>
+              <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WEEK 29 · 코딩</span>
               <span style="font-size: 16px; font-weight: 500">관찰과 개입</span>
             </span>
           </button>
       </div>
     </section>
 
-    <nav aria-label="다른 작품" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #DDDDDD; padding-top: 40px">
+    <nav aria-label="다른 작품" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #2C2C2A; padding-top: 40px">
       <a href="work07-ui.html" style="min-height: 44px; display: flex; flex-direction: column; gap: 6px">
-        <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">PREV</span>
+        <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">PREV</span>
         <span style="font-size: 18px; font-weight: 500">← GAPPUN</span>
       </a>
       <a href="index.html#portfolio" style="min-height: 44px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end">
-        <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">LIST</span>
+        <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">LIST</span>
         <span style="font-size: 18px; font-weight: 500">작품 목록 →</span>
       </a>
     </nav>
   </main>
 
-  <footer style="border-top: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; font-size: 13px; color: #555555">© 2026 BOYOUNG CHOI</div>
+  <footer style="border-top: 1px solid #2C2C2A">
+    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; font-size: 13px; color: #9A9992">© 2026 BOYOUNG CHOI</div>
   </footer>
 
   <div id="pop" hidden style="position: fixed; inset: 0; z-index: 100; overflow-y: auto; background: rgba(10, 10, 10, 0.6); display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box">
       <button type="button" data-close aria-label="팝업 닫기" tabindex="-1" style="position: fixed; inset: 0; border: 0; padding: 0; background: transparent; cursor: default"></button>
-      <div role="dialog" aria-modal="true" id="popDialog" style="position: relative; width: min(1000px, 100%); background: #FFFFFF; color: #111111; border: 1px solid #555555; box-sizing: border-box; padding: 64px 56px 48px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start">
-        <button type="button" data-close id="popClose" aria-label="닫기" style="position: absolute; top: 14px; right: 14px; width: 48px; height: 48px; border: 0; background: transparent; color: #111111; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0">
+      <div role="dialog" aria-modal="true" id="popDialog" style="position: relative; width: min(1000px, 100%); background: #161616; color: #E4E3DD; border: 1px solid #9A9992; box-sizing: border-box; padding: 64px 56px 48px; display: flex; flex-wrap: wrap; gap: 40px 56px; align-items: flex-start">
+        <button type="button" data-close id="popClose" aria-label="닫기" style="position: absolute; top: 14px; right: 14px; width: 48px; height: 48px; border: 0; background: transparent; color: #E4E3DD; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0">
           <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
         </button>
-        <div style="flex: 1 1 340px; min-width: 0; border: 1px solid #555555; box-sizing: border-box">
-          <video id="popVideo" hidden muted loop playsinline style="width: 100%; max-height: min(70vh, 720px); object-fit: contain; display: block; background: #FFFFFF"></video>
-          <img id="popImg" alt="" style="width: 100%; max-height: min(70vh, 720px); object-fit: contain; display: block; background: #FFFFFF">
+        <div style="flex: 1 1 340px; min-width: 0; border: 1px solid #9A9992; box-sizing: border-box">
+          <video id="popVideo" hidden muted loop playsinline style="width: 100%; max-height: min(70vh, 720px); object-fit: contain; display: block; background: #161616"></video>
+          <img id="popImg" alt="" style="width: 100%; max-height: min(70vh, 720px); object-fit: contain; display: block; background: #161616">
         </div>
         <div style="flex: 1 1 300px; min-width: 0; padding-top: 72px; display: flex; flex-direction: column; gap: 18px">
-          <span style="font-size: 12px; letter-spacing: 0.12em; color: #555555" id="popWeek"></span>
+          <span style="font-size: 12px; letter-spacing: 0.12em; color: #9A9992" id="popWeek"></span>
           <h3 style="margin: 0; font-size: 30px; line-height: 1.3; font-weight: 700; letter-spacing: -0.01em" id="popTopic"></h3>
           <p style="margin: 0; font-size: 15px; line-height: 1.85; color: #444444" id="popDesc"></p>
-          <a id="popLink" hidden href="#" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 20px; border-radius: 999px; background: #111111; color: #FFFFFF; font-size: 14px; font-weight: 500">인터랙티브 포스터 실행 ↗</a>
+          <a id="popLink" hidden href="#" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 20px; border-radius: 999px; background: #E4E3DD; color: #111111; font-size: 14px; font-weight: 500">인터랙티브 포스터 실행 ↗</a>
         </div>
       </div>
     </div>

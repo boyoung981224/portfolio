@@ -3,268 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BOYOUNG CHOI · 포트폴리오</title>
-<meta name="description" content="디자이너 최보영(BOYOUNG CHOI)의 포트폴리오 · 브랜딩, 그래픽, UX/UI">
+<title>최보영 · BOYOUNG CHOI Portfolio</title>
+<meta name="description" content="디자이너 최보영(BOYOUNG CHOI)의 포트폴리오 · 브랜딩, 패키지, UX/UI, 그래픽, AI 포스터">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&amp;display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#FFFFFF}
-a{color:#111111;text-decoration:none}a:hover{color:#555555}
-</style>
-<style>[hidden]{display:none !important}</style>
-<style>
-html{scroll-behavior:smooth}
-@media (max-width: 640px){ h1{font-size:14vw !important} #track .slide{flex-basis:82vw !important;height:66vw !important} }
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Serif+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500&display=swap">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<div style="font-family: 'Noto Sans KR', sans-serif; color: #111111; background: #FFFFFF; word-break: keep-all">
 
-  <header id="top" style="border-bottom: 1px solid #DDDDDD; background: #FFFFFF">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-      <a href="#top" style="display: flex; flex-direction: column; gap: 4px">
-        <span style="font-size: 18px; font-weight: 700; letter-spacing: -0.01em">BOYOUNG CHOI</span>
-        <span style="font-size: 12px; color: #555555">최보영 · Designer</span>
-      </a>
-      <nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; gap: 8px 36px; font-size: 16px">
-        <a href="#portfolio" style="min-height: 44px; display: inline-flex; align-items: center">Portfolio</a>
-        <a href="#about" style="min-height: 44px; display: inline-flex; align-items: center">About</a>
-        <a href="#skills" style="min-height: 44px; display: inline-flex; align-items: center">Tools</a>
-        <a href="#contact" style="min-height: 44px; display: inline-flex; align-items: center">Contact</a>
-      </nav>
+<header class="top">
+  <a class="logo" href="#top" aria-label="최보영 처음으로">최보영<small>Boyoung Choi</small></a>
+  <nav class="menu" aria-label="주요 메뉴">
+    <div class="dd">
+      <button type="button" class="dd-btn" aria-expanded="false" aria-controls="work-sub">Work <span aria-hidden="true">+</span></button>
+      <ul class="dd-list" id="work-sub">
+        <li><a href="#branding" data-jump="branding">Branding</a></li>
+        <li><a href="#uxui" data-jump="uxui">UX/UI</a></li>
+        <li><a href="#poster" data-jump="poster">Poster</a></li>
+        <li><a href="#work" data-jump="all">All work</a></li>
+      </ul>
     </div>
-  </header>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <section style="max-width: 1440px; margin: 0 auto; padding: 72px 40px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 64px">
-    <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; letter-spacing: 0.12em">
-      <span>DESIGN PORTFOLIO — 2026</span>
-      <span>BRANDING / GRAPHIC / DIGITAL</span>
+<main id="top">
+
+  <!-- (01) Hero : 3D 작업 공간 -->
+  <section class="hero" aria-label="소개">
+    <canvas id="ascii" aria-hidden="true"></canvas>
+    <svg class="axes" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 100 100">
+      <g stroke="#2B3BFF" stroke-width="1" vector-effect="non-scaling-stroke" fill="none">
+        <line x1="0" y1="40" x2="100" y2="40" vector-effect="non-scaling-stroke"/>
+        <line x1="50" y1="0" x2="50" y2="100" vector-effect="non-scaling-stroke"/>
+        <line x1="50" y1="40" x2="8" y2="0" vector-effect="non-scaling-stroke"/>
+        <line x1="50" y1="40" x2="96" y2="4" vector-effect="non-scaling-stroke"/>
+        <line x1="50" y1="40" x2="18" y2="100" vector-effect="non-scaling-stroke"/>
+        <line x1="50" y1="40" x2="84" y2="100" vector-effect="non-scaling-stroke"/>
+      </g>
+    </svg>
+    <div class="stage"><div class="world" id="world"></div></div>
+    <div class="shade"></div>
+
+    <div class="intro">
+      <h1>Design <svg class="ast" viewBox="0 0 20 20" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="10" y1="1" x2="10" y2="19"/><line x1="1" y1="10" x2="19" y2="10"/><line x1="3.6" y1="3.6" x2="16.4" y2="16.4"/><line x1="16.4" y1="3.6" x2="3.6" y2="16.4"/></g></svg> begins<br><i>with</i> Why.</h1>
+      <p>디자인은 ‘왜?’라는 질문에서 시작한다고 생각합니다. 디자인의 이유와 본질을 고민하고, 이를 다양한 시각적 언어로 풀어내어 의미 있는 경험을 만드는 디자이너가 되고 싶습니다.</p>
+      <div class="cta"><a href="#work">작업 보기 ↗</a><a href="#about">디자이너 소개</a></div>
     </div>
-    <h1 style="margin: 0; font-size: clamp(64px, 14vw, 210px); line-height: 0.95; font-weight: 700; letter-spacing: -0.02em">PORTFOLIO</h1>
-    <p style="margin: 0; font-size: 22px; font-weight: 400">Brand Identity / Package Design / UX/UI / Graphic / Motion</p>
+    <span class="scroll-hint" aria-hidden="true">Scroll</span>
   </section>
 
-  <section id="portfolio" style="max-width: 1440px; margin: 0 auto; padding: 0 40px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
-    <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: baseline">
-      <h2 style="margin: 0; font-size: 26px; font-weight: 700">Selected works</h2>
-      <span style="font-size: 13px; letter-spacing: 0.08em; color: #555555">DESIGN PROJECTS</span>
+  <!-- (02) Work -->
+  <section class="band" id="work" aria-labelledby="work-title">
+    <div class="band-head">
+      <div>
+        <h2 id="work-title"><i>Work</i></h2>
+      </div>
     </div>
-
-    <div id="carousel" style="overflow: hidden; width: 100%">
-        <div id="track" style="display: flex; gap: 24px; will-change: transform">
-          <a class="slide" href="work01.html" aria-label="YOUNG ART 상세 보기" style="flex: 0 0 520px; height: 420px; background: #E4E4E4; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/96544e3e83c90eca6dbb8ce0636bf78a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">01 · YOUNG ART</span>
-          </a>
-          <a class="slide" href="work02.html" aria-label="GREEK DAY 상세 보기" style="flex: 0 0 520px; height: 420px; background: #E9EDF3; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/f3d2ae3a3c272f4a50bb6046b7e29884.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">02 · GREEK DAY</span>
-          </a>
-          <a class="slide" href="work03.html" aria-label="WORLD ENVIRONMENT DAY 상세 보기" style="flex: 0 0 520px; height: 420px; background: #ECECEC; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/c055a771ada55f55fc8bebd8ea6f3c9b.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">03 · WORLD ENVIRONMENT DAY</span>
-          </a>
-          <a class="slide" href="work04.html" aria-label="MASRA SUN 상세 보기" style="flex: 0 0 520px; height: 420px; background: #F0F0F0; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/f4e30bf41a08673301c85d7f2d14144c.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">04 · MASRA SUN</span>
-          </a>
-          <a class="slide" href="work05.html" aria-label="MILEY 상세 보기" style="flex: 0 0 520px; height: 420px; background: #E8E8E8; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/251c1f190f2dc63a7907102bcc8e6e97.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">05 · MILEY</span>
-          </a>
-          <a class="slide" href="work06.html" aria-label="MOOD CHOCO 상세 보기" style="flex: 0 0 520px; height: 420px; background: #F5F5F5; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/237cc0f11079fd202207fdc051ba9486.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">06 · MOOD CHOCO</span>
-          </a>
-          <a class="slide" href="work07.html" aria-label="GAPPUN 상세 보기" style="flex: 0 0 520px; height: 420px; background: #EDEDED; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/393885939582af6f9a2979ac16a4cd27.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">07 · GAPPUN</span>
-          </a>
-          <a class="slide" href="a-n-e.html" aria-label="a-n-e 상세 보기" style="flex: 0 0 520px; height: 420px; background: #F2F2F2; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/b3d32bfa53453ceb4181be796cb3e887.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">08 · a-n-e</span>
-          </a>
-          <a class="slide" href="work01.html" aria-label="YOUNG ART 상세 보기" style="flex: 0 0 520px; height: 420px; background: #E4E4E4; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/96544e3e83c90eca6dbb8ce0636bf78a.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">01 · YOUNG ART</span>
-          </a>
-          <a class="slide" href="work02.html" aria-label="GREEK DAY 상세 보기" style="flex: 0 0 520px; height: 420px; background: #E9EDF3; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/f3d2ae3a3c272f4a50bb6046b7e29884.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">02 · GREEK DAY</span>
-          </a>
-          <a class="slide" href="work03.html" aria-label="WORLD ENVIRONMENT DAY 상세 보기" style="flex: 0 0 520px; height: 420px; background: #ECECEC; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/c055a771ada55f55fc8bebd8ea6f3c9b.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">03 · WORLD ENVIRONMENT DAY</span>
-          </a>
-          <a class="slide" href="work04.html" aria-label="MASRA SUN 상세 보기" style="flex: 0 0 520px; height: 420px; background: #F0F0F0; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/f4e30bf41a08673301c85d7f2d14144c.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">04 · MASRA SUN</span>
-          </a>
-          <a class="slide" href="work05.html" aria-label="MILEY 상세 보기" style="flex: 0 0 520px; height: 420px; background: #E8E8E8; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/251c1f190f2dc63a7907102bcc8e6e97.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">05 · MILEY</span>
-          </a>
-          <a class="slide" href="work06.html" aria-label="MOOD CHOCO 상세 보기" style="flex: 0 0 520px; height: 420px; background: #F5F5F5; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/237cc0f11079fd202207fdc051ba9486.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">06 · MOOD CHOCO</span>
-          </a>
-          <a class="slide" href="work07.html" aria-label="GAPPUN 상세 보기" style="flex: 0 0 520px; height: 420px; background: #EDEDED; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/393885939582af6f9a2979ac16a4cd27.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">07 · GAPPUN</span>
-          </a>
-          <a class="slide" href="a-n-e.html" aria-label="a-n-e 상세 보기" style="flex: 0 0 520px; height: 420px; background: #F2F2F2; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; color: #6B6B6B">
-            <img src="assets/b3d32bfa53453ceb4181be796cb3e887.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block">
-            <span style="position: absolute; top: 20px; left: 20px; font-size: 13px; color: #111111; background: rgba(255, 255, 255, 0.85); padding: 4px 10px">08 · a-n-e</span>
-          </a>
-        </div>
+    <div class="tools-row">
+      <div class="filters" id="filters" role="group" aria-label="분야 필터"></div>
+      <div class="views" role="group" aria-label="보기 방식">
+        <button type="button" data-view="grid" aria-pressed="true">Grid</button>
+        <button type="button" data-view="index" aria-pressed="false">Index</button>
+      </div>
     </div>
+    <div class="grid" id="grid"></div>
+    <table class="index" id="index" hidden>
+      <thead><tr><th>No.</th><th>Title</th><th>Discipline</th><th style="text-align:right">Year</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="preview" id="preview" aria-hidden="true"><img alt=""></div>
+  </section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-      <p style="margin: 0; font-size: 14px; color: #555555">마우스를 올리면 잠시 멈춥니다.</p>
-      <div style="display: flex; gap: 10px">
-        <button type="button" id="prevBtn" aria-label="이전 작품" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid #111111; background: #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"></path></svg>
-        </button>
-        <button type="button" id="pauseBtn" aria-label="자동 넘김 일시정지" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid #111111; background: #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
-          <span id="iconPlay" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 4l13 8-13 8z"></path></svg></span>
-          <span id="iconPause"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5v14M15 5v14"></path></svg></span>
-        </button>
-        <button type="button" id="nextBtn" aria-label="다음 작품" style="width: 52px; height: 52px; border-radius: 50%; border: 1px solid #111111; background: #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: center; cursor: pointer; padding: 0">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"></path></svg>
-        </button>
+  <!-- (03) a-n-e -->
+  <section class="band" id="ane" aria-labelledby="ane-title">
+    <div class="band-head">
+      <div>
+        <h2 id="ane-title">a-n-e</h2>
+        <p class="ane-desc">동아리 활동으로 매주 주어진 주제에 맞춰 아이디어를 구상하고,<br>AI로 생성한 이미지를 활용해 포스터를 제작했습니다.</p>
+      </div>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="이전 포스터">←</button>
+        <button type="button" id="next" aria-label="다음 포스터">→</button>
+      </div>
+    </div>
+    <div class="strip" id="strip" tabindex="0" aria-label="주차별 포스터 목록"></div>
+  </section>
+
+  <!-- (04) About -->
+  <section class="band" id="about" aria-labelledby="about-title">
+    <div class="about">
+      <h2 class="big" id="about-title">About <i>me.</i></h2>
+      <div class="txt">
+        <p class="lead">‘왜?’라는 질문에서 시작하는 디자이너</p>
+        <p>디자인은 ‘왜?’라는 질문에서 시작한다고 생각합니다. 단순히 아름다운 결과물을 만드는 것이 아니라, 디자인의 이유와 본질을 고민하고, 이를 시각적 언어로 풀어내고자 합니다.</p>
+        <p>작은 아이디어에서 브랜드의 이야기를 발견하고, 브랜딩, 그래픽, 편집, 콘텐츠, UX/UI 등 다양한 매체를 통해 의미 있는 시각적 경험을 만들어가는 디자이너가 되고 싶습니다.</p>
+        <table class="edu">
+          <caption>Education</caption>
+          <tr><td>2017.02</td><td>중앙대학교사범대학부속고등학교 졸업</td></tr>
+          <tr><td>2017.03 – 2020.02</td><td>동서울대학교 레저스포츠학과 졸업</td></tr>
+          <tr><td>2020.03 – 2022.02</td><td>건양대학교 재활퍼스널트레이닝학과 편입 및 졸업</td></tr>
+          <tr><td>2025.03 – 2027.02</td><td>한국폴리텍대학 디지털콘텐츠학과 졸업 예정</td></tr>
+        </table>
       </div>
     </div>
   </section>
 
-  <section id="about" style="max-width: 1440px; margin: 0 auto; padding: 120px 40px; box-sizing: border-box; border-top: 1px solid #DDDDDD; display: flex; flex-direction: column; gap: 72px">
-    <h2 style="margin: 0; font-size: 26px; font-weight: 700">About me</h2>
-    <div style="display: flex; flex-wrap: wrap; gap: 56px; justify-content: space-between; align-items: flex-start">
-      <p style="flex: 1 1 480px; margin: 0; font-size: clamp(40px, 4.6vw, 64px); line-height: 1.35; font-weight: 500; letter-spacing: -0.03em">Design Begins<br>with Why</p>
-      <div style="flex: 0 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-        <p style="margin: 0; font-size: 20px; font-weight: 500; line-height: 1.5">‘왜?’라는 질문에서 시작하는 디자이너</p>
-        <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #444444">디자인은 ‘왜?’라는 질문에서 시작한다고 생각합니다. 단순히 아름다운 결과물을 만드는 것이 아니라, 디자인의 이유와 본질을 고민하고, 이를 시각적 언어로 풀어내고자 합니다. 작은 아이디어에서 브랜드의 이야기를 발견하고, 브랜딩, 그래픽, 편집, 콘텐츠, UX/UI 등 다양한 매체를 통해 의미 있는 시각적 경험을 만들어가는 디자이너가 되고 싶습니다.</p>
-        <div style="display: flex; flex-direction: column; gap: 14px; padding-top: 24px; border-top: 1px solid #DDDDDD">
-          <h3 style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em">EDUCATION</h3>
-          <dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 24px; font-size: 14px; line-height: 1.6">
-            <dt style="color: #555555">2017.02</dt><dd style="margin: 0">중앙대학교사범대학부속고등학교 졸업</dd>
-            <dt style="color: #555555">2017.03 – 2020.02</dt><dd style="margin: 0">동서울대학교 레저스포츠학과 졸업</dd>
-            <dt style="color: #555555">2020.03 – 2022.02</dt><dd style="margin: 0">건양대학교 재활퍼스널트레이닝학과 편입 및 졸업</dd>
-            <dt style="color: #555555">2025.03 – 2027.02</dt><dd style="margin: 0">한국폴리텍대학 디지털콘텐츠학과 졸업 예정</dd>
-          </dl>
-        </div>
+  <!-- (05) Tools -->
+  <section class="band" id="skills" aria-labelledby="tools-title">
+    <div class="band-head">
+      <div>
+        <h2 id="tools-title">Tools</h2>
       </div>
     </div>
+    <ul class="toolset">
+      <li><img src="assets/tool-ps.png" alt="">Photoshop</li>
+      <li><img src="assets/80445e53e9dfcd59e2a1adaa3fe8ca39.png" alt="">Illustrator</li>
+      <li><img src="assets/f64bcabaad8ec9e319d2b7fd4035bb90.png" alt="">InDesign</li>
+      <li><img src="assets/tool-figma.png" alt="">Figma</li>
+      <li><img src="assets/cb8328b4dc5b678da348bb9e770cfe30.png" alt="">After Effects</li>
+      <li><img src="assets/ff085f41f3a924a9e64f0e7f07eea89c.webp" alt="">Premiere Pro</li>
+      <li><img src="assets/58e339219826c41d4446e4ce66ec8f05.webp" alt="">HTML</li>
+      <li><img src="assets/b36a19b45b9b6384f25bcb0bef7b8089.webp" alt="">CSS</li>
+    </ul>
   </section>
 
-  <section id="skills" style="max-width: 1440px; margin: 0 auto; padding: 120px 40px; box-sizing: border-box; border-top: 1px solid #DDDDDD; display: flex; flex-direction: column; gap: 56px; position: relative">
-    <h2 style="margin: 0; font-size: 26px; font-weight: 700">Tools</h2>
-    <div style="display: flex; flex-wrap: wrap; gap: 0 40px">
-      <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/207df3077cde2aba858eed33447c8682.png" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">Photoshop</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/80445e53e9dfcd59e2a1adaa3fe8ca39.png" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">Illustrator</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/f64bcabaad8ec9e319d2b7fd4035bb90.png" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">InDesign</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/aff5aa2cfb8abb5972f1e9c191a5d3ac.jpg" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">Figma</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/cb8328b4dc5b678da348bb9e770cfe30.png" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">After Effects</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/ff085f41f3a924a9e64f0e7f07eea89c.webp" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">Premiere Pro</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/58e339219826c41d4446e4ce66ec8f05.webp" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">HTML</h3>
-        </div>
-      
-        <div style="flex: 1 1 300px; max-width: calc((100% - 80px) / 3 + 0.1px); min-width: 260px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 40px 0; border-bottom: 1px solid #DDDDDD; box-sizing: border-box">
-          <img src="assets/b36a19b45b9b6384f25bcb0bef7b8089.webp" alt="" style="width: 56px; height: 56px; object-fit: contain; object-position: center; display: block">
-          <h3 style="margin: 8px 0 0; font-size: 20px; font-weight: 700">CSS</h3>
-        </div>
-    </div>
-  </section>
-
-  <section id="contact" style="max-width: 1440px; margin: 0 auto; padding: 120px 40px 140px; box-sizing: border-box; border-top: 1px solid #DDDDDD; display: flex; flex-direction: column; gap: 64px">
-    <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: baseline">
-      <h2 style="margin: 0; font-size: 26px; font-weight: 700">Contact</h2>
-    </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 48px; justify-content: flex-start; align-items: center">
-      <div style="flex: 0 1 calc(55% - 48px); min-width: 300px; display: flex; flex-direction: column; gap: 20px">
-        <p style="margin: 0; font-size: clamp(22px, 2.3vw, 32px); line-height: 1.75; font-weight: 700; letter-spacing: -0.02em">저에 대해 더 궁금하시다면,<br>언제든 연락해 주세요.</p>
-        <p style="margin: 0; font-size: 18px; color: #555555">포트폴리오를 봐주셔서 감사합니다.</p>
-      </div>
-      <dl style="flex: 1 1 280px; margin: 0; display: grid; justify-content: start; grid-template-columns: auto auto; gap: 18px 48px; font-size: 17px">
-        <dt style="font-weight: 700">Mobile</dt>
-        <dd style="margin: 0"><a href="tel:01094950345">010.9495.0345</a></dd>
-        <dt style="font-weight: 700">Email</dt>
-        <dd style="margin: 0"><a href="mailto:0345ch@naver.com">0345ch@naver.com</a></dd>
+  <!-- (06) Contact -->
+  <section class="band" id="contact" aria-labelledby="contact-title">
+    <div class="contact">
+      <h2 id="contact-title">저에 대해 더 궁금하시다면,<br><i>언제든</i> 연락해 주세요.</h2>
+      <dl>
+        <dt>Mobile</dt><dd>010.9495.0345</dd>
+        <dt>Email</dt><dd>0345ch@naver.com</dd>
+        <p>포트폴리오를 봐주셔서 감사합니다.</p>
       </dl>
     </div>
   </section>
+</main>
 
-  <footer style="border-top: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #555555">
-      <span>© 2026 BOYOUNG CHOI</span>
-      <a href="#top" style="color: #555555">TOP ↑</a>
-    </div>
-  </footer>
-</div>
-<script>
-(function () {
-  var track = document.getElementById('track');
-  var box = document.getElementById('carousel');
-  var count = track.children.length / 2;
-  var index = 0, paused = false, hover = false, reset = null;
-  function step() { var c = track.children[0]; return c.getBoundingClientRect().width + 24; }
-  function go(anim) {
-    track.style.transition = anim ? 'transform 600ms ease' : 'none';
-    track.style.transform = 'translateX(-' + (index * step()) + 'px)';
-  }
-  function next() {
-    if (index >= count) return;
-    index += 1; go(true);
-    if (index >= count) { clearTimeout(reset); reset = setTimeout(function () { index = 0; go(false); }, 650); }
-  }
-  function prev() {
-    if (index === 0) {
-      index = count; go(false);
-      track.offsetWidth;
-      index = count - 1; go(true);
-    } else { index -= 1; go(true); }
-  }
-  box.addEventListener('mouseenter', function () { hover = true; });
-  box.addEventListener('mouseleave', function () { hover = false; });
-  box.addEventListener('focusin', function () { hover = true; });
-  box.addEventListener('focusout', function () { hover = false; });
-  document.getElementById('nextBtn').addEventListener('click', next);
-  document.getElementById('prevBtn').addEventListener('click', prev);
-  var pb = document.getElementById('pauseBtn');
-  pb.addEventListener('click', function () {
-    paused = !paused;
-    document.getElementById('iconPlay').hidden = !paused;
-    document.getElementById('iconPause').hidden = paused;
-    pb.setAttribute('aria-label', paused ? '자동 넘김 재생' : '자동 넘김 일시정지');
-  });
-  window.addEventListener('resize', function () { go(false); });
-  setInterval(function () { if (!paused && !hover && !document.hidden) next(); }, 3000);
-})();
-</script>
+<footer>
+  <span>© 2026 BOYOUNG CHOI · 최보영</span>
+  <a href="#top">TOP ↑</a>
+</footer>
+
+<script src="home.js"></script>
 </body>
 </html>

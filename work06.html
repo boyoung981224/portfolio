@@ -6,56 +6,71 @@
 <title>MOOD CHOCO 상세 · BOYOUNG CHOI · 포트폴리오</title>
 <meta name="description" content="디자이너 최보영(BOYOUNG CHOI)의 포트폴리오 · 브랜딩, 그래픽, UX/UI">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif+KR:wght@400;600;700&amp;display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#FFFFFF}
+body{margin:0;background:#111111}
 a{color:inherit;text-decoration:none}a:hover{opacity:.7}
+.menu2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font:16px 'EB Garamond',serif}
+.menu2>a,.dd2-btn{min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.dd2{position:relative}.dd2-btn span{color:#9A9992;transition:transform .25s}
+.dd2-list{position:absolute;right:-14px;top:100%;z-index:20;margin:0;padding:8px 0;list-style:none;min-width:160px;background:#151515;border:1px solid #2C2C2A;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.dd2-list a{display:flex;min-height:40px;align-items:center;padding:0 18px;font-size:17px}
+.dd2-list a:hover{background:#1f1f1f;opacity:1}
+.dd2:hover .dd2-list,.dd2:focus-within .dd2-list{opacity:1;visibility:visible}
+.dd2:hover .dd2-btn span{transform:rotate(45deg)}
 </style>
 <style>[hidden]{display:none !important}</style>
 
 </head>
 <body>
-<div style="min-height: 100vh; font-family: 'Noto Sans KR', sans-serif; color: #111111; background: #FFFFFF; word-break: keep-all">
+<div style="min-height: 100vh; font-family: 'Noto Serif KR', 'EB Garamond', serif; color: #E4E3DD; background: #111111; word-break: keep-all">
 
-  <header style="border-bottom: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-      <a href="index.html#portfolio" style="display: flex; flex-direction: column; gap: 4px">
-        <span style="font-size: 18px; font-weight: 700">BOYOUNG CHOI</span>
-        <span style="font-size: 12px; color: #555555">최보영 · Designer</span>
+  <header style="border-bottom: 1px solid #2C2C2A">
+    <div style="max-width: 1440px; margin: 0 auto; padding: 20px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center">
+      <a href="index.html" style="display: inline-flex; align-items: baseline; gap: 8px; min-height: 44px; align-items: center">
+        <span style="font: 700 22px/1 'Noto Serif KR', serif; letter-spacing: -0.02em">최보영</span>
+        <span style="font: 13px 'EB Garamond', serif; color: #9A9992">Boyoung Choi</span>
       </a>
-      <nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; gap: 8px 36px; font-size: 16px">
-        <a href="index.html#portfolio" style="min-height: 44px; display: inline-flex; align-items: center">Portfolio</a>
-        <a href="index.html#about" style="min-height: 44px; display: inline-flex; align-items: center">About</a>
-        <a href="index.html#skills" style="min-height: 44px; display: inline-flex; align-items: center">Tools</a>
-        <a href="index.html#contact" style="min-height: 44px; display: inline-flex; align-items: center">Contact</a>
+      <nav aria-label="주요 메뉴" class="menu2">
+        <div class="dd2">
+          <a href="index.html#work" class="dd2-btn">Work <span aria-hidden="true">+</span></a>
+          <ul class="dd2-list">
+            <li><a href="index.html#branding">Branding</a></li>
+            <li><a href="index.html#uxui">UX/UI</a></li>
+            <li><a href="index.html#poster">Poster</a></li>
+          </ul>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main style="max-width: 1440px; margin: 0 auto; padding: 48px 40px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 72px">
-    <a href="index.html#portfolio" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #555555">← 작품 목록으로</a>
+    <a href="index.html#portfolio" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #9A9992">← 작품 목록으로</a>
 
     <div style="display: flex; flex-direction: column; gap: 28px">
-      <span style="font-size: 13px; letter-spacing: 0.12em; color: #555555">PROJECT 06</span>
+      <span style="font-size: 13px; letter-spacing: 0.12em; color: #9A9992">PROJECT 06</span>
       <h1 style="margin: 0; font-size: clamp(40px, 5.6vw, 80px); line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">MOOD CHOCO</h1>
-      <p style="margin: 0; font-size: 20px; color: #555555">Branding / Packaging</p>
+      <p style="margin: 0; font-size: 20px; color: #9A9992">Branding / Packaging</p>
     </div>
 
-    <dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid #111111; border-bottom: 1px solid #DDDDDD">
+    <dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid #E4E3DD; border-bottom: 1px solid #2C2C2A">
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">CATEGORY</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">CATEGORY</dt>
         <dd style="margin: 0; font-size: 16px">Packaging</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">YEAR</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">YEAR</dt>
         <dd style="margin: 0; font-size: 16px">2026</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WORK SCOPE</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WORK SCOPE</dt>
         <dd style="margin: 0; font-size: 16px">개인 프로젝트 / 100%</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">TOOLS</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">TOOLS</dt>
         <dd style="margin: 0; font-size: 16px">Illustrator, Figma</dd>
       </div>
     </dl>
@@ -65,26 +80,26 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
     <div style="display: flex; flex-wrap: wrap; gap: 32px 56px">
       <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
         <h2 style="margin: 0; font-size: 20px; font-weight: 700">Overview</h2>
-        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #555555">무드초코는 기분에 따라 선택하는 프리미엄 수제 초콜릿 브랜드입니다. 12가지 감정을 맛과 컬러, 그래픽으로 표현하며, 자신의 감정을 발견하고 일상 속 달콤한 휴식을 경험할 수 있도록 기획했습니다.</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #9A9992">무드초코는 기분에 따라 선택하는 프리미엄 수제 초콜릿 브랜드입니다. 12가지 감정을 맛과 컬러, 그래픽으로 표현하며, 자신의 감정을 발견하고 일상 속 달콤한 휴식을 경험할 수 있도록 기획했습니다.</p>
       </div>
       <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
         <h2 style="margin: 0; font-size: 20px; font-weight: 700">Concept</h2>
-        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #555555">‘오늘의 기분을 담은 초콜릿’을 콘셉트로 감정, 발견, 휴식의 가치를 담았습니다. 12가지 감정을 맛과 컬러로 연결하여 자신의 기분에 맞는 초콜릿을 고르는 특별한 경험을 제공합니다.</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #9A9992">‘오늘의 기분을 담은 초콜릿’을 콘셉트로 감정, 발견, 휴식의 가치를 담았습니다. 12가지 감정을 맛과 컬러로 연결하여 자신의 기분에 맞는 초콜릿을 고르는 특별한 경험을 제공합니다.</p>
       </div>
     </div>
 
-    <section aria-labelledby="mc-logo" style="display: flex; flex-direction: column; gap: 32px; border-top: 1px solid #DDDDDD; padding-top: 72px">
+    <section aria-labelledby="mc-logo" style="display: flex; flex-direction: column; gap: 32px; border-top: 1px solid #2C2C2A; padding-top: 72px">
       <h2 id="mc-logo" style="margin: 0; font-size: 26px; font-weight: 700">Logo System</h2>
       <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
         <img src="assets/bc991cdaeb08b988d09bccafa264ec6f.png" alt="MOOD CHOCO 아치형 심볼과 세리프 워드마크 로고" style="flex: 1.3 1 520px; min-width: 0; width: 100%; height: auto; display: block; background: #FFFFFF">
         <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 28px">
         <div style="display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">LOGO CONCEPT</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #555555">다양한 감정을 담는 아치 안에 변화하는 기분을 상징하는 원, 포근한 휴식의 구름, 감정을 발견하는 순간의 별을 담았습니다. 오늘의 기분에 맞춰 초콜릿을 고르는 브랜드 경험을 표현했습니다.</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #9A9992">다양한 감정을 담는 아치 안에 변화하는 기분을 상징하는 원, 포근한 휴식의 구름, 감정을 발견하는 순간의 별을 담았습니다. 오늘의 기분에 맞춰 초콜릿을 고르는 브랜드 경험을 표현했습니다.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">LOGO SYSTEM</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #555555">섬세한 선으로 구성한 심볼과 세리프 워드마크를 조합했습니다. 초콜릿 브라운을 기본으로 사용하고, 맛과 감정을 연결하는 포인트 컬러를 패키지에 적용해 일관된 브랜드 이미지를 이어갑니다.</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #9A9992">섬세한 선으로 구성한 심볼과 세리프 워드마크를 조합했습니다. 초콜릿 브라운을 기본으로 사용하고, 맛과 감정을 연결하는 포인트 컬러를 패키지에 적용해 일관된 브랜드 이미지를 이어갑니다.</p>
         </div>
         </div>
       </div>
@@ -93,20 +108,20 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
     <section aria-labelledby="mc-kw" style="display: flex; flex-direction: column; gap: 32px">
       <h2 id="mc-kw" style="margin: 0; font-size: 26px; font-weight: 700">Design Keywords</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px">
-        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #DDDDDD; border-radius: 20px">
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #2C2C2A; border-radius: 20px">
           <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; padding: 6px 14px; border-radius: 999px; background: #FE9A45; color: #49362F">Emotion</span>
           <h3 style="margin: 0; font-size: 19px; font-weight: 700">감정</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">매일 달라지는 기분을 초콜릿의 맛과 색으로 표현</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9A9992">매일 달라지는 기분을 초콜릿의 맛과 색으로 표현</p>
         </div>
-        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #DDDDDD; border-radius: 20px">
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #2C2C2A; border-radius: 20px">
           <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; padding: 6px 14px; border-radius: 999px; background: #FE9A45; color: #49362F">Discovery</span>
           <h3 style="margin: 0; font-size: 19px; font-weight: 700">발견</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">지금의 마음을 살피고 나에게 맞는 초콜릿을 선택</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9A9992">지금의 마음을 살피고 나에게 맞는 초콜릿을 선택</p>
         </div>
-        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #DDDDDD; border-radius: 20px">
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #2C2C2A; border-radius: 20px">
           <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; padding: 6px 14px; border-radius: 999px; background: #FE9A45; color: #49362F">Rest</span>
           <h3 style="margin: 0; font-size: 19px; font-weight: 700">휴식</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">달콤한 초콜릿을 통해 일상 속 여유와 위로를 경험</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9A9992">달콤한 초콜릿을 통해 일상 속 여유와 위로를 경험</p>
         </div>
       </div>
     </section>
@@ -116,105 +131,105 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
       <h3 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">Main Color</h3>
       <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px">
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #49362F; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #49362F; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Chocolate Brown</span>
-            <span style="color: #555555">HEX #49362F</span>
-            <span style="color: #555555">RGB 73 / 54 / 47</span>
-            <span style="color: #555555">CMYK 0 / 26 / 36 / 71</span>
+            <span style="color: #9A9992">HEX #49362F</span>
+            <span style="color: #9A9992">RGB 73 / 54 / 47</span>
+            <span style="color: #9A9992">CMYK 0 / 26 / 36 / 71</span>
           </div>
         </div>
       </div>
-      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #555555">초콜릿의 깊고 진한 풍미를 연상시키는 브라운을 메인 컬러로 선정했습니다. 로고와 패키지에 공통으로 적용해 통일감을 유지하고, 맛과 감정을 나타내는 포인트 컬러를 돋보이게 합니다.</p>
+      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #9A9992">초콜릿의 깊고 진한 풍미를 연상시키는 브라운을 메인 컬러로 선정했습니다. 로고와 패키지에 공통으로 적용해 통일감을 유지하고, 맛과 감정을 나타내는 포인트 컬러를 돋보이게 합니다.</p>
 
       <h3 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">Sub Color</h3>
       <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); gap: 24px">
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #FC739E; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #FC739E; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Strawberry Pink</span>
-            <span style="color: #555555">HEX #FC739E</span>
+            <span style="color: #9A9992">HEX #FC739E</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #FDD034; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #FDD034; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Banana Yellow</span>
-            <span style="color: #555555">HEX #FDD034</span>
+            <span style="color: #9A9992">HEX #FDD034</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #DDFB45; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #DDFB45; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Lemon Lime</span>
-            <span style="color: #555555">HEX #DDFB45</span>
+            <span style="color: #9A9992">HEX #DDFB45</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #FEC4C3; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #FEC4C3; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Peach Pink</span>
-            <span style="color: #555555">HEX #FEC4C3</span>
+            <span style="color: #9A9992">HEX #FEC4C3</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #A5C47E; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #A5C47E; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Matcha Green</span>
-            <span style="color: #555555">HEX #A5C47E</span>
+            <span style="color: #9A9992">HEX #A5C47E</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #FEF1D1; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #FEF1D1; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Vanilla Champagne</span>
-            <span style="color: #555555">HEX #FEF1D1</span>
+            <span style="color: #9A9992">HEX #FEF1D1</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #5ADFFD; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #5ADFFD; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Salt Blue</span>
-            <span style="color: #555555">HEX #5ADFFD</span>
+            <span style="color: #9A9992">HEX #5ADFFD</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #B49FE8; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #B49FE8; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Blueberry Purple</span>
-            <span style="color: #555555">HEX #B49FE8</span>
+            <span style="color: #9A9992">HEX #B49FE8</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #B2B2B4; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #B2B2B4; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Dark Silver</span>
-            <span style="color: #555555">HEX #B2B2B4</span>
+            <span style="color: #9A9992">HEX #B2B2B4</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #FE8622; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #FE8622; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Orange</span>
-            <span style="color: #555555">HEX #FE8622</span>
+            <span style="color: #9A9992">HEX #FE8622</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #D49790; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #D49790; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Coffee Copper</span>
-            <span style="color: #555555">HEX #D49790</span>
+            <span style="color: #9A9992">HEX #D49790</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #F0DCC2; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #F0DCC2; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Milk Beige</span>
-            <span style="color: #555555">HEX #F0DCC2</span>
+            <span style="color: #9A9992">HEX #F0DCC2</span>
           </div>
         </div>
       </div>
-      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #555555">원재료에서 연상되는 색에 감정의 분위기를 담아 12가지 맛을 구분했습니다. 로고와 감정 그래픽과 패키지 양 끝에 금속박을 적용해 맛과 기분을 함께 고르는 즐거움을 전달합니다.</p>
+      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #9A9992">원재료에서 연상되는 색에 감정의 분위기를 담아 12가지 맛을 구분했습니다. 로고와 감정 그래픽과 패키지 양 끝에 금속박을 적용해 맛과 기분을 함께 고르는 즐거움을 전달합니다.</p>
     </section>
 
     <div style="display: flex; flex-direction: column; gap: 24px">
@@ -229,20 +244,20 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
       </div>
     </div>
 
-    <nav aria-label="다른 작품" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #DDDDDD; padding-top: 40px">
+    <nav aria-label="다른 작품" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #2C2C2A; padding-top: 40px">
       <a href="work05.html" style="min-height: 44px; display: flex; flex-direction: column; gap: 6px">
-        <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">PREV</span>
+        <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">PREV</span>
         <span style="font-size: 18px; font-weight: 500">← MILEY</span>
       </a>
       <a href="work07.html" style="min-height: 44px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end">
-        <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">NEXT</span>
+        <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">NEXT</span>
         <span style="font-size: 18px; font-weight: 500">GAPPUN →</span>
       </a>
     </nav>
   </main>
 
-  <footer style="border-top: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; font-size: 13px; color: #555555">© 2026 BOYOUNG CHOI</div>
+  <footer style="border-top: 1px solid #2C2C2A">
+    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; font-size: 13px; color: #9A9992">© 2026 BOYOUNG CHOI</div>
   </footer>
 </div>
 

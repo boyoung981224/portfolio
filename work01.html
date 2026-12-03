@@ -6,56 +6,71 @@
 <title>YOUNG ART 상세 · BOYOUNG CHOI · 포트폴리오</title>
 <meta name="description" content="디자이너 최보영(BOYOUNG CHOI)의 포트폴리오 · 브랜딩, 그래픽, UX/UI">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Noto+Serif+KR:wght@400;600;700&amp;display=swap">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#FFFFFF}
+body{margin:0;background:#111111}
 a{color:inherit;text-decoration:none}a:hover{opacity:.7}
+.menu2{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font:16px 'EB Garamond',serif}
+.menu2>a,.dd2-btn{min-height:44px;display:inline-flex;align-items:center;gap:6px}
+.dd2{position:relative}.dd2-btn span{color:#9A9992;transition:transform .25s}
+.dd2-list{position:absolute;right:-14px;top:100%;z-index:20;margin:0;padding:8px 0;list-style:none;min-width:160px;background:#151515;border:1px solid #2C2C2A;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.dd2-list a{display:flex;min-height:40px;align-items:center;padding:0 18px;font-size:17px}
+.dd2-list a:hover{background:#1f1f1f;opacity:1}
+.dd2:hover .dd2-list,.dd2:focus-within .dd2-list{opacity:1;visibility:visible}
+.dd2:hover .dd2-btn span{transform:rotate(45deg)}
 </style>
 <style>[hidden]{display:none !important}</style>
 
 </head>
 <body>
-<div style="min-height: 100vh; font-family: 'Noto Sans KR', sans-serif; color: #111111; background: #FFFFFF; word-break: keep-all">
+<div style="min-height: 100vh; font-family: 'Noto Serif KR', 'EB Garamond', serif; color: #E4E3DD; background: #111111; word-break: keep-all">
 
-  <header style="border-bottom: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
-      <a href="index.html#portfolio" style="display: flex; flex-direction: column; gap: 4px">
-        <span style="font-size: 18px; font-weight: 700">BOYOUNG CHOI</span>
-        <span style="font-size: 12px; color: #555555">최보영 · Designer</span>
+  <header style="border-bottom: 1px solid #2C2C2A">
+    <div style="max-width: 1440px; margin: 0 auto; padding: 20px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center">
+      <a href="index.html" style="display: inline-flex; align-items: baseline; gap: 8px; min-height: 44px; align-items: center">
+        <span style="font: 700 22px/1 'Noto Serif KR', serif; letter-spacing: -0.02em">최보영</span>
+        <span style="font: 13px 'EB Garamond', serif; color: #9A9992">Boyoung Choi</span>
       </a>
-      <nav aria-label="주요 메뉴" style="display: flex; flex-wrap: wrap; gap: 8px 36px; font-size: 16px">
-        <a href="index.html#portfolio" style="min-height: 44px; display: inline-flex; align-items: center">Portfolio</a>
-        <a href="index.html#about" style="min-height: 44px; display: inline-flex; align-items: center">About</a>
-        <a href="index.html#skills" style="min-height: 44px; display: inline-flex; align-items: center">Tools</a>
-        <a href="index.html#contact" style="min-height: 44px; display: inline-flex; align-items: center">Contact</a>
+      <nav aria-label="주요 메뉴" class="menu2">
+        <div class="dd2">
+          <a href="index.html#work" class="dd2-btn">Work <span aria-hidden="true">+</span></a>
+          <ul class="dd2-list">
+            <li><a href="index.html#branding">Branding</a></li>
+            <li><a href="index.html#uxui">UX/UI</a></li>
+            <li><a href="index.html#poster">Poster</a></li>
+          </ul>
+        </div>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
     </div>
   </header>
 
   <main style="max-width: 1440px; margin: 0 auto; padding: 48px 40px 120px; box-sizing: border-box; display: flex; flex-direction: column; gap: 72px">
-    <a href="index.html#portfolio" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #555555">← 작품 목록으로</a>
+    <a href="index.html#portfolio" style="align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: #9A9992">← 작품 목록으로</a>
 
     <div style="display: flex; flex-direction: column; gap: 28px">
-      <span style="font-size: 13px; letter-spacing: 0.12em; color: #555555">PROJECT 01</span>
+      <span style="font-size: 13px; letter-spacing: 0.12em; color: #9A9992">PROJECT 01</span>
       <h1 style="margin: 0; font-size: clamp(40px, 5.6vw, 80px); line-height: 1.1; font-weight: 700; letter-spacing: -0.02em">YOUNG ART</h1>
-      <p style="margin: 0; font-size: 20px; color: #555555">Rebranding / Motion Graphics</p>
+      <p style="margin: 0; font-size: 20px; color: #9A9992">Rebranding / Motion Graphics</p>
     </div>
 
-    <dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid #111111; border-bottom: 1px solid #DDDDDD">
+    <dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid #E4E3DD; border-bottom: 1px solid #2C2C2A">
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">CATEGORY</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">CATEGORY</dt>
         <dd style="margin: 0; font-size: 16px">Rebranding</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">YEAR</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">YEAR</dt>
         <dd style="margin: 0; font-size: 16px">2026</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">WORK SCOPE</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">WORK SCOPE</dt>
         <dd style="margin: 0; font-size: 16px">개인 프로젝트 / 100%</dd>
       </div>
       <div style="flex: 1 1 220px; padding: 24px 0; display: flex; flex-direction: column; gap: 8px">
-        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #555555">TOOLS</dt>
+        <dt style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">TOOLS</dt>
         <dd style="margin: 0; font-size: 16px">Figma, Illustrator</dd>
       </div>
     </dl>
@@ -65,26 +80,26 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
     <div style="display: flex; flex-wrap: wrap; gap: 32px 56px">
       <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
         <h2 style="margin: 0; font-size: 20px; font-weight: 700">Overview</h2>
-        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #555555">문구·팬시·미술용품 브랜드 영아트의 로고 리뉴얼 프로젝트입니다. 어린 시절의 추억을 부드러운 곡선과 미니멀한 디자인으로 재해석하여 다양한 연령층이 공감할 수 있는 현대적인 브랜드 아이덴티티를 구축했습니다.</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #9A9992">문구·팬시·미술용품 브랜드 영아트의 로고 리뉴얼 프로젝트입니다. 어린 시절의 추억을 부드러운 곡선과 미니멀한 디자인으로 재해석하여 다양한 연령층이 공감할 수 있는 현대적인 브랜드 아이덴티티를 구축했습니다.</p>
       </div>
       <div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 12px">
         <h2 style="margin: 0; font-size: 20px; font-weight: 700">Concept</h2>
-        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #555555">추억, 모던함, 부드러움을 핵심 키워드로 영아트의 친숙한 이미지를 현대적으로 재해석했습니다. 유연한 곡선과 기하학적 워드마크, 딥 그린과 아이보리를 통해 따뜻하고 세련된 브랜드 이미지를 표현했습니다.</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.9; color: #9A9992">추억, 모던함, 부드러움을 핵심 키워드로 영아트의 친숙한 이미지를 현대적으로 재해석했습니다. 유연한 곡선과 기하학적 워드마크, 딥 그린과 아이보리를 통해 따뜻하고 세련된 브랜드 이미지를 표현했습니다.</p>
       </div>
     </div>
 
-    <section aria-labelledby="ya-logo" style="display: flex; flex-direction: column; gap: 32px; border-top: 1px solid #DDDDDD; padding-top: 72px">
+    <section aria-labelledby="ya-logo" style="display: flex; flex-direction: column; gap: 32px; border-top: 1px solid #2C2C2A; padding-top: 72px">
       <h2 id="ya-logo" style="margin: 0; font-size: 26px; font-weight: 700">Logo System</h2>
       <div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start">
         <img src="assets/75d9a7dcfc016bf9b1d5b952fd75dfb5.png" alt="YOUNG ART 프라이머리 로고, 심볼 마크, 워드마크" style="flex: 1.3 1 520px; min-width: 0; width: 100%; height: auto; display: block; background: #FFFFFF">
         <div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 28px">
         <div style="display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">LOGO CONCEPT</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #555555">영아트의 이니셜을 유연한 곡선으로 재해석하여 추억과 예술의 연결을 표현했습니다. 부드럽게 이어지는 선은 기억과 감정의 흐름을 상징하며, 간결한 형태를 통해 현대적인 브랜드 감성을 담았습니다.</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #9A9992">영아트의 이니셜을 유연한 곡선으로 재해석하여 추억과 예술의 연결을 표현했습니다. 부드럽게 이어지는 선은 기억과 감정의 흐름을 상징하며, 간결한 형태를 통해 현대적인 브랜드 감성을 담았습니다.</p>
         </div>
         <div style="display: flex; flex-direction: column; gap: 10px">
           <h3 style="margin: 0; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">LOGO SYSTEM</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #555555">유기적인 곡선의 심볼과 기하학적인 워드마크를 결합하여 감성과 현대성이 조화를 이루는 로고 시스템을 구축했습니다. 프라이머리 로고, 심볼 마크, 워드마크로 구성하여 다양한 매체에서도 일관된 브랜드 아이덴티티를 유지하도록 했습니다.</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.9; color: #9A9992">유기적인 곡선의 심볼과 기하학적인 워드마크를 결합하여 감성과 현대성이 조화를 이루는 로고 시스템을 구축했습니다. 프라이머리 로고, 심볼 마크, 워드마크로 구성하여 다양한 매체에서도 일관된 브랜드 아이덴티티를 유지하도록 했습니다.</p>
         </div>
         </div>
       </div>
@@ -93,20 +108,20 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
     <section aria-labelledby="ya-kw" style="display: flex; flex-direction: column; gap: 32px">
       <h2 id="ya-kw" style="margin: 0; font-size: 26px; font-weight: 700">Design Keywords</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px">
-        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #DDDDDD; border-radius: 20px">
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #2C2C2A; border-radius: 20px">
           <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; padding: 6px 14px; border-radius: 999px; background: #F2EFE5; color: #003F2C">Memory</span>
           <h3 style="margin: 0; font-size: 19px; font-weight: 700">추억의 연결</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">영아트와 함께한 추억을 현대적 디자인으로 연결</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9A9992">영아트와 함께한 추억을 현대적 디자인으로 연결</p>
         </div>
-        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #DDDDDD; border-radius: 20px">
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #2C2C2A; border-radius: 20px">
           <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; padding: 6px 14px; border-radius: 999px; background: #F2EFE5; color: #003F2C">Creativity</span>
           <h3 style="margin: 0; font-size: 19px; font-weight: 700">유연한 창의성</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">자유롭게 이어지는 곡선으로 창의적 가능성 표현</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9A9992">자유롭게 이어지는 곡선으로 창의적 가능성 표현</p>
         </div>
-        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #DDDDDD; border-radius: 20px">
+        <div style="display: flex; flex-direction: column; gap: 14px; padding: 28px 24px; border: 1px solid #2C2C2A; border-radius: 20px">
           <span style="align-self: flex-start; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; padding: 6px 14px; border-radius: 999px; background: #F2EFE5; color: #003F2C">Modernity</span>
           <h3 style="margin: 0; font-size: 19px; font-weight: 700">현대적인 세련미</h3>
-          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #555555">친숙한 브랜드 감성을 간결한 디자인으로 재해석</p>
+          <p style="margin: 0; font-size: 15px; line-height: 1.7; color: #9A9992">친숙한 브랜드 감성을 간결한 디자인으로 재해석</p>
         </div>
       </div>
     </section>
@@ -115,25 +130,25 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
       <h2 id="ya-color" style="margin: 0; font-size: 26px; font-weight: 700">Color System</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 24px">
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #003F2C; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #003F2C; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Deep Green · Primary</span>
-            <span style="color: #555555">HEX #003F2C</span>
-            <span style="color: #555555">RGB 0 / 63 / 44</span>
-            <span style="color: #555555">CMYK 100 / 0 / 30 / 75</span>
+            <span style="color: #9A9992">HEX #003F2C</span>
+            <span style="color: #9A9992">RGB 0 / 63 / 44</span>
+            <span style="color: #9A9992">CMYK 100 / 0 / 30 / 75</span>
           </div>
         </div>
         <div style="display: flex; flex-direction: column; gap: 14px">
-          <div style="height: 140px; background: #F2EFE5; border: 1px solid #DDDDDD; box-sizing: border-box"></div>
+          <div style="height: 140px; background: #F2EFE5; border: 1px solid #2C2C2A; box-sizing: border-box"></div>
           <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px">
             <span style="font-size: 16px; font-weight: 700">Warm Ivory · Secondary</span>
-            <span style="color: #555555">HEX #F2EFE5</span>
-            <span style="color: #555555">RGB 242 / 239 / 229</span>
-            <span style="color: #555555">CMYK 0 / 1 / 5 / 5</span>
+            <span style="color: #9A9992">HEX #F2EFE5</span>
+            <span style="color: #9A9992">RGB 242 / 239 / 229</span>
+            <span style="color: #9A9992">CMYK 0 / 1 / 5 / 5</span>
           </div>
         </div>
       </div>
-      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #555555">딥 그린과 따뜻한 아이보리 컬러를 조합하여 영아트가 지닌 예술적 깊이와 추억의 감성을 표현했습니다. 차분한 그린은 브랜드의 신뢰감과 세련미를, 부드러운 아이보리는 기억의 따뜻함을 전달하며 조화로운 브랜드 이미지를 형성합니다.</p>
+      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #9A9992">딥 그린과 따뜻한 아이보리 컬러를 조합하여 영아트가 지닌 예술적 깊이와 추억의 감성을 표현했습니다. 차분한 그린은 브랜드의 신뢰감과 세련미를, 부드러운 아이보리는 기억의 따뜻함을 전달하며 조화로운 브랜드 이미지를 형성합니다.</p>
     </section>
 
     <section aria-labelledby="ya-pattern" style="display: flex; flex-direction: column; gap: 28px">
@@ -143,23 +158,23 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
           <img src="assets/bc3294fa349a1918f56c5bfdffd0bd2a.png" alt="YOUNG ART 그래픽 패턴 01, 딥 그린 바탕의 흐르는 아이보리 곡선" style="width: 100%; height: auto; display: block">
           <figcaption style="display: flex; flex-direction: column; gap: 6px">
             <span style="font-size: 16px; font-weight: 700">Pattern 01 | Flowing Lines — 흐르는 선</span>
-            <span style="font-size: 15px; line-height: 1.8; color: #555555">로고의 부드러운 곡선을 확대하고 교차시켜 유기적인 흐름과 역동적인 조형미를 표현했습니다.</span>
+            <span style="font-size: 15px; line-height: 1.8; color: #9A9992">로고의 부드러운 곡선을 확대하고 교차시켜 유기적인 흐름과 역동적인 조형미를 표현했습니다.</span>
           </figcaption>
         </figure>
         <figure style="flex: 1 1 420px; margin: 0; display: flex; flex-direction: column; gap: 14px">
           <img src="assets/eae0aa5a37c43f9222edf87ea5b359fa.png" alt="YOUNG ART 그래픽 패턴 02, 아이보리 바탕에 반복되고 겹치는 딥 그린 곡선" style="width: 100%; height: auto; display: block">
           <figcaption style="display: flex; flex-direction: column; gap: 6px">
             <span style="font-size: 16px; font-weight: 700">Pattern 02 | Connected Memories — 연결된 기억</span>
-            <span style="font-size: 15px; line-height: 1.8; color: #555555">곡선의 반복과 중첩을 통해 추억이 서로 연결되고 쌓이는 모습을 시각적으로 표현했습니다.</span>
+            <span style="font-size: 15px; line-height: 1.8; color: #9A9992">곡선의 반복과 중첩을 통해 추억이 서로 연결되고 쌓이는 모습을 시각적으로 표현했습니다.</span>
           </figcaption>
         </figure>
       </div>
-      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #555555">영아트 로고의 유연한 곡선을 확장하여 브랜드 고유의 그래픽 패턴을 개발했습니다. 자유롭게 이어지고 반복되는 선을 통해 창의성과 예술적 감성을 표현하며, 다양한 매체에서도 일관된 브랜드 아이덴티티를 전달합니다.</p>
+      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #9A9992">영아트 로고의 유연한 곡선을 확장하여 브랜드 고유의 그래픽 패턴을 개발했습니다. 자유롭게 이어지고 반복되는 선을 통해 창의성과 예술적 감성을 표현하며, 다양한 매체에서도 일관된 브랜드 아이덴티티를 전달합니다.</p>
     </section>
 
     <section aria-label="로고 모션 그래픽" style="display: flex; flex-direction: column; gap: 32px">
       <h2 style="margin: 0; font-size: 26px; font-weight: 700">Logo Motion Graphics</h2>
-      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #555555">영아트의 친숙한 감성과 현대적인 디자인을 연결하는 로고 모션 그래픽입니다. 하나의 부드러운 곡선에서 시작해 선이 반복되고 교차하며 창의적인 가능성을 표현합니다. 이후 확장된 선들이 하나의 로고로 완성되며, 영아트의 따뜻하면서도 세련된 브랜드 아이덴티티를 전달합니다.</p>
+      <p style="margin: 0; max-width: 820px; font-size: 15px; line-height: 1.9; color: #9A9992">영아트의 친숙한 감성과 현대적인 디자인을 연결하는 로고 모션 그래픽입니다. 하나의 부드러운 곡선에서 시작해 선이 반복되고 교차하며 창의적인 가능성을 표현합니다. 이후 확장된 선들이 하나의 로고로 완성되며, 영아트의 따뜻하면서도 세련된 브랜드 아이덴티티를 전달합니다.</p>
       <video src="assets/9017083782f145c7c7f70de26fc58ec9.mp4" poster="assets/154aa43d7b67531b2bbf73aa8d13e953.jpg" controls muted autoplay loop playsinline preload="metadata" aria-label="YOUNG ART 로고 모션 그래픽 영상" style="width: 100%; aspect-ratio: 16 / 9; display: block; background: #E8E4DD"></video>
     </section>
 
@@ -168,20 +183,20 @@ a{color:inherit;text-decoration:none}a:hover{opacity:.7}
       <img src="assets/5e59437771fcdd79b407a876866afa30.jpg" alt="YOUNG ART 쇼핑백, 노트, 봉투, 컵 등 브랜드 어플리케이션" style="width: 100%; height: auto; display: block">
     </div>
 
-    <nav aria-label="다른 작품" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #DDDDDD; padding-top: 40px">
+    <nav aria-label="다른 작품" style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; border-top: 1px solid #2C2C2A; padding-top: 40px">
       <a href="index.html#portfolio" style="min-height: 44px; display: flex; flex-direction: column; gap: 6px">
-        <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">PREV</span>
+        <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">PREV</span>
         <span style="font-size: 18px; font-weight: 500">← 작품 목록</span>
       </a>
       <a href="work02.html" style="min-height: 44px; display: flex; flex-direction: column; gap: 6px; align-items: flex-end">
-        <span style="font-size: 12px; letter-spacing: 0.1em; color: #555555">NEXT</span>
+        <span style="font-size: 12px; letter-spacing: 0.1em; color: #9A9992">NEXT</span>
         <span style="font-size: 18px; font-weight: 500">GREEK DAY →</span>
       </a>
     </nav>
   </main>
 
-  <footer style="border-top: 1px solid #DDDDDD">
-    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; font-size: 13px; color: #555555">© 2026 BOYOUNG CHOI</div>
+  <footer style="border-top: 1px solid #2C2C2A">
+    <div style="max-width: 1440px; margin: 0 auto; padding: 24px 40px; box-sizing: border-box; font-size: 13px; color: #9A9992">© 2026 BOYOUNG CHOI</div>
   </footer>
 </div>
 
