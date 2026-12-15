@@ -344,3 +344,4 @@ footer {
 @media (max-width: 640px) { .ane-desc br { display: none; } }
 .ane-ai { margin: 12px 0 0; font: 16px var(--serif); color: var(--ink); }
 .ane-ai span { font-size: 13px; letter-spacing: .08em; color: var(--sub); margin-right: 14px; text-transform: uppercase; }
+.tool-sub { margin: 56px 0 18px; font: 400 15px var(--serif); color: var(--sub); letter-spacing: .02em; }
