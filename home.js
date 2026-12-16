@@ -51,49 +51,6 @@
   let heroOn = true;
   new IntersectionObserver(([en]) => { heroOn = en.isIntersecting; }).observe(hero);
 
-  // ASCII 배경
-  const cv = document.getElementById('ascii');
-  const ctx = cv.getContext('2d');
-  const CH = '#*=+:;.0OXSAEN%@&RU';
-  let cols = 0, rows = 0, cells = [];
-  const fs = 14;
-  function sizeAscii() {
-    const d = Math.min(devicePixelRatio || 1, 2);
-    cv.width = hero.clientWidth * d;
-    cv.height = hero.clientHeight * d;
-    ctx.setTransform(d, 0, 0, d, 0, 0);
-    cols = Math.ceil(hero.clientWidth / (fs * 0.62));
-    rows = Math.ceil(hero.clientHeight / fs);
-    cells = Array.from({ length: cols * rows }, () => Math.random() < 0.42 ? CH[(Math.random() * CH.length) | 0] : ' ');
-    drawAscii();
-  }
-  function drawAscii() {
-    ctx.clearRect(0, 0, cv.width, cv.height);
-    ctx.font = `${fs}px "Courier New", monospace`;
-    ctx.textBaseline = 'top';
-    for (let r = 0; r < rows; r++) {
-      for (let c = 0; c < cols; c++) {
-        const ch = cells[r * cols + c];
-        if (ch === ' ') continue;
-        const dx = c / cols - 0.5, dy = r / rows - 0.46;
-        const a = Math.max(0.05, 0.42 - Math.hypot(dx * 1.2, dy) * 0.7);
-        ctx.fillStyle = `rgba(17,17,17,${(a*0.55).toFixed(3)})`;
-        ctx.fillText(ch, c * fs * 0.62, r * fs);
-      }
-    }
-  }
-  const ro = new ResizeObserver(sizeAscii);
-  ro.observe(hero);
-  if (!still) {
-    setInterval(() => {
-      if (!heroOn || document.hidden) return;
-      for (let k = 0; k < 90; k++) {
-        const i = (Math.random() * cells.length) | 0;
-        cells[i] = Math.random() < 0.45 ? CH[(Math.random() * CH.length) | 0] : ' ';
-      }
-      drawAscii();
-    }, 140);
-  }
 
   /* ---------- (02) Work : 필터 · 그리드 · 인덱스 ---------- */
   const grid = document.getElementById('grid');
