@@ -3,7 +3,7 @@
   IDEA    : 작업물이 공중에 떠 있는 3D 작업실(생태제작소 레퍼런스) → 아래로 내리면 정리된 아카이브
   PICTURE : 첫 화면 전체를 채우는 3D 작품 공간 + ASCII 배경 + 파란 축선
   COLOUR  : 흰 종이 #FFF · 먹색 #111 · 축선 블루 #2B3BFF · 분야별 형광 칩
-  TYPE    : EB Garamond(영문 세리프) + Noto Serif KR(국문 세리프) + Noto Sans KR(작은 정보)
+  TYPE    : Noto Sans KR 한 가지로 통일
 */
 :root {
   --bg: #FFFFFF;
@@ -12,8 +12,8 @@
   --sub: #555555;
   --line: #DDDDDD;
   --blue: #2B3BFF;
-  --serif: 'EB Garamond', 'Noto Serif KR', Georgia, serif;
-  --kserif: 'Noto Serif KR', 'EB Garamond', serif;
+  --serif: 'Noto Sans KR', Arial, sans-serif;
+  --kserif: 'Noto Sans KR', Arial, sans-serif;
   --sans: 'Noto Sans KR', Arial, sans-serif;
 }
 
@@ -146,22 +146,22 @@ button { font: inherit; color: inherit; }
   z-index: 3;
   left: max(4vw, 16px);
   bottom: clamp(28px, 6vh, 64px);
-  width: min(760px, 92vw);
+  width: 92vw;
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 26px;
 }
 .label { font: 14px var(--serif); color: var(--sub); }
 .intro h1 {
   margin: 0;
-  font: 400 clamp(46px, 7vw, 108px)/1 var(--serif);
-  letter-spacing: -0.015em;
+  font: 500 clamp(44px, 10vw, 190px)/1.05 var(--serif);
+  letter-spacing: -0.045em;
   text-wrap: balance;
 }
-.intro h1 i { font-style: italic; }
+.intro h1 i { font-style: normal; font-weight: 300; }
 .ast { display: inline-block; width: .62em; height: .62em; vertical-align: .04em; animation: spin 9s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
-.intro p { margin: 0; font-size: 17px; line-height: 1.75; color: #333333; max-width: 560px; }
+.intro p { margin: 0; font-size: clamp(16px, 1.35vw, 21px); line-height: 1.75; color: #333333; max-width: 46em; }
 .intro p b { color: var(--ink); font-weight: 700; }
 .cta { display: flex; gap: 28px; flex-wrap: wrap; font: 16px var(--kserif); }
 .cta a { border-bottom: 1px solid currentColor; padding-bottom: 2px; min-height: 32px; display: inline-flex; align-items: flex-end; }
