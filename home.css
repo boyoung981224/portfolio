@@ -149,7 +149,7 @@ button { font: inherit; color: inherit; }
 .intro h1 {
   margin: 0;
   font: 500 clamp(44px, 10vw, 190px)/1.05 var(--serif);
-  letter-spacing: -0.045em;
+  letter-spacing: 0;
   text-wrap: balance;
 }
 .intro h1 i { font-style: normal; font-weight: 300; }
@@ -184,7 +184,7 @@ button { font: inherit; color: inherit; }
 .band-head h2 {
   margin: 8px 0 0;
   font: 400 clamp(40px, 6vw, 88px)/1 var(--serif);
-  letter-spacing: -0.02em;
+  letter-spacing: 0;
 }
 .band-head h2 i { font-style: italic; }
 .meta { font: 14px var(--serif); color: var(--sub); }
@@ -275,7 +275,7 @@ button { font: inherit; color: inherit; }
 
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px 80px; }
-.about .big { margin: 0; font: 400 clamp(44px, 6.4vw, 96px)/1.02 var(--serif); letter-spacing: -0.02em; }
+.about .big { margin: 0; font: 400 clamp(44px, 6.4vw, 96px)/1.02 var(--serif); letter-spacing: 0; }
 .about .big i { font-style: italic; }
 .about .txt p { margin: 0 0 20px; font-size: 18px; line-height: 1.85; color: #333333; }
 .about .txt p.lead { font-size: 22px; color: var(--ink); line-height: 1.6; }
