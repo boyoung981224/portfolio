@@ -152,7 +152,7 @@ button { font: inherit; color: inherit; }
   letter-spacing: 0;
   text-wrap: balance;
 }
-.intro h1 i { font-style: normal; font-weight: 300; }
+.intro h1 i { font-style: normal; font-weight: inherit; }
 .ast { display: inline-block; width: .62em; height: .62em; vertical-align: .04em; animation: spin 9s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .intro p { margin: 0; font-size: clamp(16px, 1.35vw, 21px); line-height: 1.75; color: #333333; max-width: 46em; }
