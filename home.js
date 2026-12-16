@@ -45,118 +45,11 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const chips = (tags) => tags.map((t) => `<span class="chip c-${t}">${TAGS[t]}</span>`).join('');
 
-  /* ---------- (01) 3D 히어로 : 작품이 공간을 빙글빙글 도는 회전목마 ---------- */
-  const world = document.getElementById('world');
-  // [이미지, 링크, 캡션, 너비, 비율(h/w), 로고?]  — 영아트를 가장 크게, 프로젝트별로 고르게
-  const floating = [
-    ['96544e3e83c90eca6dbb8ce0636bf78a.jpg', 'work01.html', '01 · YOUNG ART', 380, .75],
-    ['a3c27884b8c06eb09d59aa2dafd0cd54.jpg', 'work01.html', '01 · YOUNG ART', 260, .75],
-    ['75d9a7dcfc016bf9b1d5b952fd75dfb5.png', 'work01.html', 'YOUNG ART · Logo', 280, .34, 1],
-    ['5e59437771fcdd79b407a876866afa30.jpg', 'work01.html', '01 · YOUNG ART', 210, 1.09],
-    ['f3d2ae3a3c272f4a50bb6046b7e29884.jpg', 'work02.html', '02 · GREEK DAY', 190, 1.6],
-    ['48eaeb14c800e636ab9cabff1979ffd1.jpg', 'work02.html', '02 · GREEK DAY', 320, .5],
-    ['718dfad202f718ed7c4e9852be0af873.jpg', 'work02.html', '02 · GREEK DAY', 200, 1.33],
-    ['c055a771ada55f55fc8bebd8ea6f3c9b.jpg', 'work03.html', '03 · WORLD ENVIRONMENT DAY', 280, 1],
-    ['29db44d8bb0173d2ab9d2f42f0cb41e8.jpg', 'work03.html', '03 · Poster', 210, 1.41],
-    ['f789533f377883c45a2c4a9ed88e8893.jpg', 'work03.html', '03 · WORLD ENVIRONMENT DAY', 280, .67],
-    ['f4e30bf41a08673301c85d7f2d14144c.jpg', 'work04.html', '04 · MASRA SUN', 320, .75],
-    ['5b6db0deeb9895cedb51a367de720818.jpg', 'work04.html', '04 · MASRA SUN', 220, 1.25],
-    ['a3a13921ae5d62965791bc3e5f08b020.png', 'work04.html', 'MASRA SUN · Logo', 250, .33, 1],
-    ['251c1f190f2dc63a7907102bcc8e6e97.jpg', 'work05.html', '05 · MILEY', 320, .67],
-    ['646e5c70d39527784892df0dc3275828.jpg', 'work05.html', '05 · MILEY', 210, 1.25],
-    ['505267172035f13e0576df9536a4c535.png', 'work05.html', 'MILEY · Logo', 240, .35, 1],
-    ['237cc0f11079fd202207fdc051ba9486.jpg', 'work06.html', '06 · MOOD CHOCO', 230, 1.5],
-    ['18ebec13788b653d55545421f1b49e56.jpg', 'work06.html', '06 · MOOD CHOCO', 300, .67],
-    ['bc991cdaeb08b988d09bccafa264ec6f.png', 'work06.html', 'MOOD CHOCO · Logo', 200, .59, 1],
-    ['393885939582af6f9a2979ac16a4cd27.jpg', 'work07.html', '07 · GAPPUN', 200, .78],
-    ['b3d32bfa53453ceb4181be796cb3e887.jpg', 'a-n-e.html', 'a-n-e · W01', 150, 1.414],
-    ['11a3f1e3be94807d219bf03d07385665.jpg', 'a-n-e.html', 'a-n-e · W10', 150, 1.414],
-    ['5cba11dcff4538b506a895a7d86757e6.jpg', 'a-n-e.html', 'a-n-e · W27', 150, 1.414]
-  ];
-  const glyphs = [['최', ''], ['보', 'plain'], ['영', ''], ['B', 'ring'], ['C', 'blue'], ['✳', 'plain']];
-
-  const narrow = matchMedia('(max-width: 640px)').matches;
-  const scale = narrow ? 0.55 : 1;
-  const R0 = narrow ? 300 : 780;
-  const PUSH = Math.round(R0 * 1.2);                     // 회전 중심을 화면 안쪽으로 밀어 앞쪽 작품이 너무 커지지 않게
-  // 섞어서 배치: 같은 프로젝트가 뭉치지 않도록 번갈아 놓는다
-  const order = [0, 7, 13, 4, 10, 16, 1, 20, 8, 14, 5, 11, 17, 2, 19, 9, 15, 6, 12, 18, 21, 3, 22];
-  const nodes = [];
-  world.innerHTML = '';
-  order.forEach((k, i) => {
-    const [img, href, cap, w, r, logo] = floating[k];
-    const W = Math.round(w * scale), H = Math.round(w * r * scale);
-    const el = document.createElement('div');
-    el.className = 'item' + (logo ? ' logo-pane' : '');
-    el.style.width = W + 'px';
-    el.style.height = H + 'px';
-    el.innerHTML = `<a href="${href}" style="width:100%;height:100%" aria-label="${esc(cap)} 보기"><img src="${A + img}" alt="" loading="${i < 10 ? 'eager' : 'lazy'}"></a><span class="cap" aria-hidden="true">${esc(cap)}</span>`;
-    world.appendChild(el);
-    const ring = i % 3;                                   // 세 개의 궤도
-    nodes.push({ el, W, H,
-      th: (i / order.length) * Math.PI * 2 * 3,           // 각 궤도를 고르게 채움
-      R: R0 * (0.72 + ring * 0.22) * (k === 0 ? 0.9 : 1),
-      y: ((ring - 1) * 210 + ((i * 53) % 90) - 45) * scale + (k === 0 ? -40 : 0) });
-  });
-  glyphs.forEach(([g, cls], i) => {
-    const el = document.createElement('span');
-    el.className = 'glyph ' + cls;
-    el.setAttribute('aria-hidden', 'true');
-    el.textContent = g;
-    world.appendChild(el);
-    nodes.push({ el, W: 0, H: 0, glyph: true, th: i * 1.05 + 0.4, R: R0 * 0.45, y: (i % 2 ? 1 : -1) * 150 * scale });
-  });
-
-  // 회전: 기본 속도 + 드래그로 휙 돌리기(관성)
+  /* ---------- (01) 히어로 : ASCII 배경 + 헤드라인 ---------- */
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const BASE = still ? 0 : 0.42;                          // rad/s ≈ 15초에 한 바퀴
-  let ang = 0, vel = BASE, my = 0, cy = 0, last = performance.now();
-  let dragging = false, lx = 0, lt = 0;
   const hero = document.querySelector('.hero');
-  addEventListener('pointermove', (e) => { my = (e.clientY / innerHeight - 0.5) * 2; });
-  hero.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('.intro, a')) return;
-    dragging = true; lx = e.clientX; lt = performance.now();
-    hero.setPointerCapture(e.pointerId);
-  });
-  hero.addEventListener('pointermove', (e) => {
-    if (!dragging) return;
-    const now = performance.now(), dx = e.clientX - lx;
-    vel = (dx / Math.max(16, now - lt)) * 0.9;           // 끈 만큼 빨라짐
-    ang += dx * 0.006;
-    lx = e.clientX; lt = now;
-  });
-  const stopDrag = () => { dragging = false; };
-  hero.addEventListener('pointerup', stopDrag);
-  hero.addEventListener('pointercancel', stopDrag);
-  // 휠을 굴리면 잠깐 가속
-  hero.addEventListener('wheel', (e) => { vel += Math.sign(e.deltaY || e.deltaX) * 0.35; }, { passive: true });
-
   let heroOn = true;
-  const heroObs = new IntersectionObserver(([en]) => { heroOn = en.isIntersecting; });
-  heroObs.observe(hero);
-  function frame(now) {
-    const dt = Math.min(0.05, (now - last) / 1000);
-    last = now;
-    if (heroOn) {
-      if (!dragging) {
-        vel += (BASE - vel) * Math.min(1, dt * 1.6);      // 관성 후 기본 속도로 복귀
-        vel = Math.max(-6, Math.min(6, vel));
-        ang += vel * dt;
-      }
-      cy += (my - cy) * 0.05;
-      world.style.transform = `translateZ(${-PUSH}px) rotateX(${(-7 - cy * 8).toFixed(2)}deg)`;
-      for (const n of nodes) {
-        const a = n.th + ang;
-        const x = Math.sin(a) * n.R, z = Math.cos(a) * n.R;
-        const face = n.glyph ? 0 : Math.sin(a) * -28;      // 살짝 바깥을 향해 기울어짐
-        n.el.style.transform = `translate3d(${(x - n.W / 2).toFixed(1)}px, ${(n.y - n.H / 2).toFixed(1)}px, ${z.toFixed(1)}px) rotateY(${face.toFixed(1)}deg)`;
-        n.el.style.opacity = (0.35 + 0.65 * (z / n.R + 1) / 2).toFixed(2);
-      }
-    }
-    requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
+  new IntersectionObserver(([en]) => { heroOn = en.isIntersecting; }).observe(hero);
 
   // ASCII 배경
   const cv = document.getElementById('ascii');
@@ -184,7 +77,7 @@
         if (ch === ' ') continue;
         const dx = c / cols - 0.5, dy = r / rows - 0.46;
         const a = Math.max(0.05, 0.42 - Math.hypot(dx * 1.2, dy) * 0.7);
-        ctx.fillStyle = `rgba(228,227,221,${a.toFixed(3)})`;
+        ctx.fillStyle = `rgba(17,17,17,${(a*0.55).toFixed(3)})`;
         ctx.fillText(ch, c * fs * 0.62, r * fs);
       }
     }
