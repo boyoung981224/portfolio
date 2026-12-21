@@ -285,7 +285,7 @@ button { font: inherit; color: inherit; }
 .edu td:first-child { font-family: var(--serif); color: var(--sub); white-space: nowrap; width: 150px; }
 
 /* ---------- Tools ---------- */
-.toolset { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+.toolset { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
 .toolset li {
   list-style: none;
   display: flex;
@@ -340,3 +340,12 @@ footer {
 .ane-ai { margin: 12px 0 0; font: 16px var(--serif); color: var(--ink); }
 .ane-ai span { font-size: 13px; letter-spacing: .08em; color: var(--sub); margin-right: 14px; text-transform: uppercase; }
 .tool-sub { margin: 56px 0 18px; font: 400 15px var(--serif); color: var(--sub); letter-spacing: .02em; }
+
+/* 툴 숙련도 % */
+.toolset li { padding-right: 28px; }
+.tl { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.tl-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.tl-top .pct { font-size: 15px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.bar { height: 3px; background: var(--line); }
+.bar i { display: block; height: 100%; background: var(--ink); }
+@media (max-width: 640px) { .toolset li { padding-right: 14px; gap: 10px; font-size: 16px; } .toolset img { width: 28px; height: 28px; } .tl-top .pct { font-size: 12px; } }
