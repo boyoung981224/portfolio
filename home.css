@@ -346,6 +346,8 @@ footer {
 .tl { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
 .tl-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .tl-top .pct { font-size: 15px; color: var(--sub); font-variant-numeric: tabular-nums; }
-.bar { height: 3px; background: var(--line); }
-.bar i { display: block; height: 100%; background: var(--ink); }
+.gauge { display: flex; gap: 4px; }
+.gauge b { position: relative; flex: 1; height: 10px; border: 1.5px solid var(--ink); overflow: hidden; }
+.gauge b.on { background: var(--ink); }
+.gauge b i { position: absolute; inset: 0 auto 0 0; background: var(--ink); }
 @media (max-width: 640px) { .toolset li { padding-right: 14px; gap: 10px; font-size: 16px; } .toolset img { width: 28px; height: 28px; } .tl-top .pct { font-size: 12px; } }
