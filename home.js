@@ -39,7 +39,7 @@
     [23, '완성되지 않은 완성', 'dcb50706e48a634ef419a4c6f9357f70'], [24, '작지만 거대한', '549a34062cfe3b928ded0b82b443e680'],
     [25, '고요함과 터짐', 'f503c51ceb7ee188fab766f5d895f0ed'], [26, '진짜와 가짜 그리고 경계선', '1e611395bdde83ebd1668b8092b1b2a5'],
     [27, '현실과 허구 또는 진짜', '5cba11dcff4538b506a895a7d86757e6'], [28, '규칙과 틈', '746286f76187134b1c328dbc3af2a0c2'],
-    [29, '관찰과 개입', '7a23ebaf44dbee7a899577d5f0fc6512']
+    [29, '관찰과 개입', '7a23ebaf44dbee7a899577d5f0fc6512'], [31, '미등록 감각', 'w31-unregistered-sensation']
   ];
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -146,7 +146,7 @@
   strip.innerHTML = posters.map(([n, topic, id]) => `
     <a href="a-n-e.html" aria-label="WEEK ${String(n).padStart(2, '0')} ${esc(topic)}">
       <img src="${A + id}.jpg" alt="" loading="lazy">
-      <span>WEEK ${String(n).padStart(2, '0')}${n >= 24 ? ' · 코딩' : ''}<b>${esc(topic)}</b></span>
+      <span>WEEK ${String(n).padStart(2, '0')}${n >= 24 && n <= 29 ? ' · 코딩' : ''}<b>${esc(topic)}</b></span>
     </a>`).join('');
   // 무한 루프를 위해 같은 포스터 목록을 한 번 더 이어 붙임 (복제본은 보조기기에서 숨김)
   const tpl = strip.innerHTML;
