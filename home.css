@@ -152,7 +152,7 @@ button { font: inherit; color: inherit; }
   letter-spacing: 0;
   text-wrap: balance;
 }
-.intro h1 i { font-style: normal; font-weight: inherit; }
+.intro h1 i { font-style: normal; font-weight: inherit; margin-right: .1em; }
 .ast { display: inline-block; width: .62em; height: .62em; vertical-align: .04em; animation: spin 9s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .intro p { margin: 0; font-size: clamp(16px, 1.35vw, 21px); line-height: 1.75; color: #333333; max-width: 46em; }
@@ -276,7 +276,7 @@ button { font: inherit; color: inherit; }
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px 80px; }
 .about .big { margin: 0; font: 400 clamp(44px, 6.4vw, 96px)/1.02 var(--serif); letter-spacing: 0; }
-.about .big i { font-style: italic; }
+.about .big i { font-style: italic; margin-left: .1em; }
 .about .txt p { margin: 0 0 20px; font-size: 18px; line-height: 1.85; color: #333333; }
 .about .txt p.lead { font-size: 22px; color: var(--ink); line-height: 1.6; }
 .edu { width: 100%; border-collapse: collapse; margin-top: 28px; font-size: 15px; }
@@ -301,7 +301,7 @@ button { font: inherit; color: inherit; }
 /* ---------- Contact / footer ---------- */
 .contact { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px 80px; align-items: end; }
 .contact h2 { margin: 0; font: 400 clamp(24px, 2.6vw, 38px)/1.35 var(--kserif); letter-spacing: -0.02em; }
-.contact h2 i { font-style: italic; }
+.contact h2 i { font-style: italic; margin-right: .1em; }
 .contact dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 14px 28px; font-size: 20px; }
 .contact dt { font: 14px var(--serif); color: var(--sub); padding-top: 6px; }
 .contact dd { margin: 0; font-family: var(--serif); }
