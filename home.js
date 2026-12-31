@@ -17,8 +17,8 @@
       tags: ['branding', 'packaging'], desc: '12가지 감정을 담은 수제 초콜릿 브랜드 · 패키지' },
     { no: '07', title: 'GAPPUN', ko: '가뿐', href: 'work07.html', img: '393885939582af6f9a2979ac16a4cd27.jpg', year: 2026,
       tags: ['uxui', 'research'], desc: '기록은 가볍게, 소비는 가뿐하게 — 소비 기록 앱 UX/UI' },
-    { no: '08', title: 'a-n-e', ko: 'AI 포스터', href: 'a-n-e.html', img: 'b3d32bfa53453ceb4181be796cb3e887.jpg', year: 2026,
-      tags: ['poster', 'coding'], desc: '29주 동안 매주 한 주제로 만든 AI · 코딩 포스터 시리즈' }
+    { no: '08', title: 'a-n-e', ko: 'AI 포스터', href: 'a-n-e.html', img: 'ane-cover.jpg', year: 2026,
+      tags: ['poster', 'coding'], desc: '31주 동안 매주 한 주제로 만든 AI · 코딩 포스터 시리즈' }
   ];
   const TAGS = { branding: 'Branding', packaging: 'Packaging', uxui: 'UX/UI', poster: 'Poster',
     content: 'Content', coding: 'Coding', motion: 'Motion', research: 'Research' };
@@ -68,7 +68,7 @@
     grid.innerHTML = list.map((p) => `
       <a class="card${p.contain ? ' contain' : ''}" href="${p.href}">
         <div class="ph"><img src="${A + p.img}" alt="${esc(p.title)} 대표 이미지" loading="lazy"><span class="no">${p.no}</span></div>
-        <div class="row"><h3>${esc(p.title)}<small>${esc(p.ko)}</small></h3><span class="yr">${p.year}</span></div>
+        <div class="row"><h3>${esc(p.title)} <small>${esc(p.ko)}</small></h3><span class="yr">${p.year}</span></div>
         <p class="desc">${esc(p.desc)}</p>
         <div class="chips">${chips(p.tags)}</div>
       </a>`).join('');

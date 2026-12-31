@@ -214,7 +214,7 @@ button { font: inherit; color: inherit; }
 .card .ph .no { position: absolute; left: 14px; top: 12px; font: 13px var(--serif); background: rgba(255,255,255,.85); padding: 2px 8px; }
 .card .row { display: flex; justify-content: space-between; gap: 12px; margin-top: 14px; align-items: baseline; }
 .card h3 { margin: 0; font: 400 clamp(20px, 2.1vw, 30px)/1.15 var(--serif); white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-.card h3 small { font: 15px var(--kserif); color: var(--sub); margin-left: 8px; white-space: nowrap; }
+.card h3 small { font: 15px var(--kserif); color: var(--sub); margin-left: 4px; white-space: nowrap; }
 .card .yr { font: 15px var(--serif); color: var(--sub); flex: none; }
 .card .desc { margin: 6px 0 10px; color: var(--sub); font-size: 15px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
